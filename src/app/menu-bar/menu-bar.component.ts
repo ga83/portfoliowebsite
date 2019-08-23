@@ -23,9 +23,6 @@ export class MenuBarComponent implements OnInit {
   }
 
   public onChange(row: any): void {
-    console.log("onChange clicked");
     this.selected.emit(row.navTemplate);
   }
-
-
 }

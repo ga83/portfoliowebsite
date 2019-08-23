@@ -20,12 +20,15 @@ export class LiveWallpapersComponent implements OnInit {
     this.template = 'kensho';
     this.initMenuRows();
 
+    /*
     setInterval( () => {
       console.log(this.template);
     }
     ,
     1000
     );
+    */
+
   }
 
   private initMenuRows(): void {
