@@ -4,13 +4,24 @@ import { NgModule } from '@angular/core';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 
+import { SidebarModule } from 'ng-sidebar';
+import { GamesComponent } from './games/games.component';
+import { LiveWallpapersComponent } from './live-wallpapers/live-wallpapers.component';
+import { WorkComponent } from './work/work.component';
+import { HomeComponent } from './home/home.component';
+
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    GamesComponent,
+    LiveWallpapersComponent,
+    WorkComponent,
+    HomeComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    SidebarModule.forRoot()
   ],
   providers: [],
   bootstrap: [AppComponent]

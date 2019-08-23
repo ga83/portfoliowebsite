@@ -1,1 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
+$headingcolor: #00ff00;
+$selectedcolor: #004400;
+
+
+html, body, p {
+  padding: 0px 0px 0px 0px;
+  margin: 0px 0px 0px 0px;
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 0px 0px 0px 0px;
+}
+
+h1 {
+  font-size: 36px;
+  text-align: center;
+  color: $headingcolor;
+  font-family: sans-serif;
+}
+
+.content-area {
+  background: #000000;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.menu-bar {
+  width: 200px;
+  min-width: 200px;
+  background: #000000;
+  min-height: 100vh;
+  float: left;
+}
+
+.menu-item {
+  cursor: pointer;
+  text-align: center;
+  height: 50px;
+  vertical-align: middle;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $headingcolor;
+  font-family: sans-serif;
+}
+
+.menu-item:hover {
+  background: $headingcolor;
+  color: $selectedcolor;
+}
