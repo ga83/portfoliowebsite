@@ -8,9 +8,6 @@ import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 })
 export class LiveWallpapersComponent implements OnInit {
 
-  @ViewChild(MenuBarComponent, {static: false })
-  private menuBarComponent: MenuBarComponent;
-
   menuRows: Array<any>;
   template: string = '';
 
