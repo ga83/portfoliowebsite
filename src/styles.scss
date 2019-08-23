@@ -1,5 +1,5 @@
-$headingcolor: #00ff00;
-$selectedcolor: #004400;
+$headingcolor: #00ff99;
+$selectedcolor: #004433;
 
 
 html, body, p {
@@ -42,6 +42,7 @@ h1 {
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
+  border-radius: 20px;
 }
 
 .menu-item:hover {
