@@ -19,16 +19,6 @@ export class LiveWallpapersComponent implements OnInit {
   ngOnInit() {
     this.template = 'kensho';
     this.initMenuRows();
-
-    /*
-    setInterval( () => {
-      console.log(this.template);
-    }
-    ,
-    1000
-    );
-    */
-
   }
 
   private initMenuRows(): void {
