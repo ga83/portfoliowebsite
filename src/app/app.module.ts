@@ -9,6 +9,7 @@ import { GamesComponent } from './games/games.component';
 import { LiveWallpapersComponent } from './live-wallpapers/live-wallpapers.component';
 import { WorkComponent } from './work/work.component';
 import { HomeComponent } from './home/home.component';
+import { MenuBarComponent } from './menu-bar/menu-bar.component';
 
 @NgModule({
   declarations: [
@@ -16,7 +17,8 @@ import { HomeComponent } from './home/home.component';
     GamesComponent,
     LiveWallpapersComponent,
     WorkComponent,
-    HomeComponent
+    HomeComponent,
+    MenuBarComponent
   ],
   imports: [
     BrowserModule,

@@ -1,5 +1,6 @@
-$headingcolor: #00ff99;
-$selectedcolor: #004433;
+$headingcolor: #006655;
+$selectedcolor: #99ffdd;
+$backgroundcolor: #ffffff;
 
 
 html, body, p {
@@ -19,7 +20,7 @@ h1 {
 }
 
 .content-area {
-  background: #000000;
+  background: $backgroundcolor;
   color: #ffffff;
   min-height: 100vh;
 }
@@ -27,16 +28,16 @@ h1 {
 .menu-bar {
   width: 200px;
   min-width: 200px;
-  background: #000000;
+  background: $backgroundcolor;
   min-height: 100vh;
   float: left;
 }
+
 
 .menu-item {
   cursor: pointer;
   text-align: center;
   height: 50px;
-  vertical-align: middle;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -44,6 +45,7 @@ h1 {
   font-family: sans-serif;
   border-radius: 20px;
 }
+
 
 .menu-item:hover {
   background: $headingcolor;

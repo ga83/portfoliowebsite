@@ -1,4 +1,5 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewChild } from '@angular/core';
+import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 
 @Component({
   selector: 'app-live-wallpapers',
@@ -7,9 +8,36 @@ import { Component, OnInit } from '@angular/core';
 })
 export class LiveWallpapersComponent implements OnInit {
 
+  @ViewChild(MenuBarComponent, {static: false })
+  private menuBarComponent: MenuBarComponent;
+
+  menuRows: Array<any>;
+  template: string = '';
+
   constructor() { }
 
   ngOnInit() {
+    this.template = 'kensho';
+    this.initMenuRows();
+
+    setInterval( () => {
+      console.log(this.template);
+    }
+    ,
+    1000
+    );
   }
 
+  private initMenuRows(): void {
+    this.menuRows = [
+      {
+        navTitle: 'Kensho',
+        navTemplate: 'kensho'
+      },
+      {
+        navTitle: 'Ribbons',
+        navTemplate: 'ribbons'
+      },
+    ];
+  }
 }

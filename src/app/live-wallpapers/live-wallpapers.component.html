@@ -1,3 +1,15 @@
 <div class="content-area">
   <h1>Live Wallpapers</h1>
+  <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
+
+  <!--
+  <ng-template [ngIf]="template == 'kensho'">
+    Kensho
+  </ng-template>
+
+  <ng-template [ngIf]="template == 'ribbons'">
+      Ribbons
+    </ng-template>
+  -->
+
 </div>
