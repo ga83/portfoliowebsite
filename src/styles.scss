@@ -34,7 +34,7 @@ h1 {
   float: left;
 }
 
-.menu-item {
+.vertical-menu-item {
   cursor: pointer;
   text-align: center;
   height: 50px;
@@ -44,6 +44,7 @@ h1 {
   color: $headingcolor;
   font-family: sans-serif;
   border-radius: 20px;
+  font-size: 24px;
 }
 
 .horizontal-menu-bar {
@@ -55,20 +56,21 @@ h1 {
 
 .horizontal-menu-item {
   cursor: pointer;
-  height: 50px;
+//  height: 50px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
   border-radius: 20px;
-  padding-left: 20px;
-  padding-right: 20px;
+  font-size: 24px;
+  padding-left: 5px;
+  padding-right: 5px;
 }
 
 
 
-.menu-item:hover {
+.vertical-menu-item:hover {
   background: $headingcolor;
   color: $selectedcolor;
 }

@@ -41,6 +41,22 @@ export class LiveWallpapersComponent implements OnInit {
         navTitle: 'Ribbons',
         navTemplate: 'ribbons'
       },
+      {
+        navTitle: 'Collage',
+        navTemplate: 'collage'
+      },
+      {
+        navTitle: 'Tiles',
+        navTemplate: 'tiles'
+      },
+      {
+        navTitle: 'NASA APOD',
+        navTemplate: 'muzei_nasa'
+      },
+      {
+        navTitle: 'World Cities',
+        navTemplate: 'muzei_cities'
+      },
     ];
   }
 }

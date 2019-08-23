@@ -2,12 +2,28 @@
   <h1>Live Wallpapers</h1>
   <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
 
-  <div *ngIf="template === 'kensho'">
+  <div *ngIf="template === 'kensho'" class="content">
     Kensho is a 90s-style plasma wallpaper inspired by the After Dark Satori screensaver.
   </div>
 
   <div *ngIf="template === 'ribbons'">
     Ribbons is a wallpaper inspired by the Windows Ribbons screensaver.
-    </div>
+  </div>
+
+  <div *ngIf="template === 'collage'">
+    Collage displays pictures from a folder of your choice.
+  </div>
+
+  <div *ngIf="template === 'tiles'">
+    Tiles displays 3D tiles with multiple configurable options.
+  </div>
+
+  <div *ngIf="template === 'muzei_nasa'">
+    NASA APOD is a Muzei plugin.
+  </div>
+
+  <div *ngIf="template === 'muzei_cities'">
+    World Cities is a Muzei plugin.
+  </div>
 
 </div>
