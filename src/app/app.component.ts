@@ -40,6 +40,15 @@ export class AppComponent {
     this.router.navigate(['work']);
   }
 
+  public openTechnologies(): void {
+    this.selectedString = 'technologies';
+    this.router.navigate(['technologies']);
+  }
+
+  public openContact(): void {
+    this.selectedString = 'contact';
+    this.router.navigate(['contact']);
+  }
 
 
 }

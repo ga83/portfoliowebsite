@@ -5,6 +5,8 @@ import { GamesComponent } from './games/games.component';
 import { LiveWallpapersComponent } from './live-wallpapers/live-wallpapers.component';
 import { WorkComponent } from './work/work.component';
 import { HomeComponent } from './home/home.component';
+import { TechnologiesComponent } from './technologies/technologies.component';
+import { ContactComponent } from './contact/contact.component';
 
 
 const routes: Routes = [
@@ -12,6 +14,8 @@ const routes: Routes = [
   { path: 'games', component: GamesComponent },
   { path: 'livewallpapers', component: LiveWallpapersComponent },
   { path: 'work', component: WorkComponent },
+  { path: 'technologies', component: TechnologiesComponent },
+  { path: 'contact', component: ContactComponent },
 ];
 
 

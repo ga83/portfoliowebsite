@@ -12,6 +12,8 @@ import { HomeComponent } from './home/home.component';
 import { MenuBarComponent } from './menu-bar/menu-bar.component';
 import { AppLinkAndGithubComponent } from './app-link-and-github/app-link-and-github.component';
 import { EmptyMenuBarComponent } from './empty-menu-bar/empty-menu-bar.component';
+import { TechnologiesComponent } from './technologies/technologies.component';
+import { ContactComponent } from './contact/contact.component';
 
 @NgModule({
   declarations: [
@@ -22,7 +24,9 @@ import { EmptyMenuBarComponent } from './empty-menu-bar/empty-menu-bar.component
     HomeComponent,
     MenuBarComponent,
     AppLinkAndGithubComponent,
-    EmptyMenuBarComponent
+    EmptyMenuBarComponent,
+    TechnologiesComponent,
+    ContactComponent
   ],
   imports: [
     BrowserModule,
