@@ -1,12 +1,9 @@
 $headingcolor: #ffffff;
-$hovercolor: #99ffdd;
-$selectedcolor: #ffffff;
-$backgroundcolor: #004433;
 $contentbackgroundcolor: #ffffff;
 $selectedbackgroundcolor: #005544;
-$horizontalhoverbackgroundcolor: #009988;
-$verticalbackgroundcolor: #002211;
-$verticalhoverbackgroundcolor: #003322;
+$horizontalhoverbackgroundcolor: rgb(0,255 * 0.6, 192 * 0.6);
+$verticalbackgroundcolor: rgb(0,255 * 0.1, 192 * 0.1);
+$verticalhoverbackgroundcolor: rgb(0,255 * 0.2, 192 * 0.2);
 $contentcolor: $selectedbackgroundcolor;
 $headingfontsize: 24px;
 $h1fontsize: 32px;
@@ -28,7 +25,7 @@ h1, h2, h3, h4, h5 {
 
 h1 {
   background: $selectedbackgroundcolor;
-  color: $selectedcolor;
+  color: $headingcolor;
   font-size: $h1fontsize;
   text-align: left;
   font-family: sans-serif;
@@ -47,8 +44,6 @@ h1 {
 .content-text {
   padding-left: 10px;
   padding-top: 10px;
-//  margin-left: 500px;
-//  margin-top: 500px;
 }
 
 .menu-bar {
@@ -110,17 +105,16 @@ h1 {
 
 .horizontal-menu-item:hover {
   background: $horizontalhoverbackgroundcolor;
-  color: $selectedcolor;
+  color: $headingcolor;
 }
 
 .vertical-menu-item-selected {
   background: $selectedbackgroundcolor;
-  color: $selectedcolor;
+  color: $headingcolor;
 }
 
 .vertical-menu-item:hover {
   background: $verticalhoverbackgroundcolor;
-//  color: $hovercolor;
 }
 
 
