@@ -1,31 +1,31 @@
 <div style="background: #eeeeee; min-height: 100vh; margin: 0px 0px 0px 0px;" >
 
-  <div class="menu-bar"  >
+  <div class="menu-bar">
 
       <div>
 
-      <div class="vertical-menu-item" (click)="openHome();">
+      <div class="vertical-menu-item" (click)="openHome();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'home' }">
         <div>
          Home
         </div>
        </div>
 
-        <div class="vertical-menu-item" (click)="openGames();">
+        <div class="vertical-menu-item" (click)="openGames();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'games' }">
       Games
     </div>
 
-    <div class="vertical-menu-item" (click)="openLiveWallpapers();">
+    <div class="vertical-menu-item" (click)="openLiveWallpapers();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'livewallpapers' }">
       Live Wallpapers
       </div>
 
-      <div class="vertical-menu-item" (click)="openWork();">
+      <div class="vertical-menu-item" (click)="openWork();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'work' }">
         Work
         </div>
 
         </div>
   </div>
 
-  <!-- router outlet loads the main page content -->
+  <!-- router outlet displays the main page content -->
   <router-outlet></router-outlet>
 
 </div>

@@ -16,13 +16,16 @@ export class MenuBarComponent implements OnInit {
   @Output()
   public selected = new EventEmitter();
 
+  public selectedString;
+
   constructor(public router: Router) { }
 
   ngOnInit() {
-
+    this.selectedString = this.menuRows[0].navTemplate;
   }
 
   public onChange(row: any): void {
+    this.selectedString = row.navTemplate;
     this.selected.emit(row.navTemplate);
   }
 }

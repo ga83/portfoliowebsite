@@ -9,24 +9,29 @@ import { Router } from '@angular/router';
 export class AppComponent {
   title = 'PortfolioWebsite';
 
+  public selectedString: string;
 
   constructor(private router: Router) {
     //
   }
 
   public openHome(): void {
+    this.selectedString = 'home';
     this.router.navigate(['']);
   }
 
   public openGames(): void {
+    this.selectedString = 'games';
     this.router.navigate(['games']);
   }
 
   public openLiveWallpapers(): void {
+    this.selectedString = 'livewallpapers';
     this.router.navigate(['livewallpapers']);
   }
 
   public openWork(): void {
+    this.selectedString = 'work';
     this.router.navigate(['work']);
   }
 

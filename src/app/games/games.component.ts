@@ -7,9 +7,28 @@ import { Component, OnInit } from '@angular/core';
 })
 export class GamesComponent implements OnInit {
 
+  menuRows: Array<any>;
+  template: string = '';
+
   constructor() { }
 
   ngOnInit() {
+    this.template = 'highwayrace';
+    this.initMenuRows();
   }
+
+  private initMenuRows(): void {
+    this.menuRows = [
+      {
+        navTitle: 'Highway Race',
+        navTemplate: 'highwayrace'
+      },
+      {
+        navTitle: 'Dolphin Trivia',
+        navTemplate: 'dolphintrivia'
+      }
+    ];
+  }
+
 
 }

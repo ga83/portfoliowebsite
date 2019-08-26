@@ -1,5 +1,5 @@
 <div class="horizontal-menu-bar">
-  <div *ngFor="let menuRow of menuRows" (click)="onChange(menuRow)" class="horizontal-menu-item">
+  <div *ngFor="let menuRow of menuRows" (click)="onChange(menuRow)" class="horizontal-menu-item" [ngClass]="{ 'horizontal-menu-item-selected': menuRow.navTemplate == selectedString }">
     <div>
       <div>
         {{ menuRow.navTitle }}

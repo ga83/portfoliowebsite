@@ -10,6 +10,7 @@ import { LiveWallpapersComponent } from './live-wallpapers/live-wallpapers.compo
 import { WorkComponent } from './work/work.component';
 import { HomeComponent } from './home/home.component';
 import { MenuBarComponent } from './menu-bar/menu-bar.component';
+import { AppLinkAndGithubComponent } from './app-link-and-github/app-link-and-github.component';
 
 @NgModule({
   declarations: [
@@ -18,7 +19,8 @@ import { MenuBarComponent } from './menu-bar/menu-bar.component';
     LiveWallpapersComponent,
     WorkComponent,
     HomeComponent,
-    MenuBarComponent
+    MenuBarComponent,
+    AppLinkAndGithubComponent
   ],
   imports: [
     BrowserModule,

@@ -3,27 +3,38 @@
   <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
 
   <div *ngIf="template === 'kensho'" class="content">
-    Kensho is a 90s-style plasma wallpaper inspired by the After Dark Satori screensaver.
+    Kensho is a 90s-style plasma wallpaper inspired by the After Dark Satori screensaver. It is written in Java and LibGDX game framework, including shaders written in GLSL. Ports to MacOS and Linux screen savers are probable, probably using C++ or Rust.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.kensholite'" [sourceLink]="'https://gitlab.com/ga83/kensholite'"></app-app-link-and-github>
+  </div>
+
+  <div *ngIf="template === 'bokeh'" class="content">
+    Bokeh is a wallpaper featuring simulated "bokeh" lights. It is written in Java and LibGDX game framework.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.bokeh'" [sourceLink]="'https://gitlab.com/ga83/bokehwallpaper'"></app-app-link-and-github>
   </div>
 
   <div *ngIf="template === 'ribbons'">
-    Ribbons is a wallpaper inspired by the Windows Ribbons screensaver.
+    Ribbons is a wallpaper inspired by the Windows Ribbons screensaver. It is written in Java and LibGDX game framework, including shaders written in GLSL. Ports to MacOS and Linux screen savers are probable, probably using C++ or Rust.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.ribbons'" [sourceLink]=""></app-app-link-and-github>
   </div>
 
   <div *ngIf="template === 'collage'">
-    Collage displays pictures from a folder of your choice.
+    Collage displays pictures from a folder of your choice. It is written in Java and LibGDX game framework. Ports to MacOS and Linux screen savers are probable, probably using C++ or Rust.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.tuxware.collage'" [sourceLink]="'https://gitlab.com/ga83/collagewallpaper'"></app-app-link-and-github>
   </div>
 
   <div *ngIf="template === 'tiles'">
-    Tiles displays 3D tiles with multiple configurable options.
+    Tiles displays 3D tiles with multiple configurable options. It is written in Java and LibGDX game framework.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.tuxware.mesh'" [sourceLink]=""></app-app-link-and-github>
   </div>
 
   <div *ngIf="template === 'muzei_nasa'">
-    NASA APOD is a Muzei plugin.
+    NASA Astronomy Picture of the Day (APOD) is a Muzei plugin. It retrieves past NASA Pictures of the Day by calling the NASA APOD API. It is written in Java.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.tux.nasaapodmuzei'" [sourceLink]="'https://gitlab.com/ga83/nasaapodmuzei'"></app-app-link-and-github>
   </div>
 
   <div *ngIf="template === 'muzei_cities'">
-    World Cities is a Muzei plugin.
+    World Cities is a Muzei plugin. It calls a custom API on my server which returns curated Flickr Photo ID's of cities licenced under Creative Commons, before downloading the images directly from Flickr. It is written in Java.
+    <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=tux.com.citiesmuzei'" [sourceLink]="'https://gitlab.com/ga83/citiesmuzei'"></app-app-link-and-github>
   </div>
 
 </div>

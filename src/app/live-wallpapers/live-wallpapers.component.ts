@@ -25,6 +25,10 @@ export class LiveWallpapersComponent implements OnInit {
         navTemplate: 'kensho'
       },
       {
+        navTitle: 'Bokeh',
+        navTemplate: 'bokeh'
+      },
+      {
         navTitle: 'Ribbons',
         navTemplate: 'ribbons'
       },
