@@ -1,10 +1,21 @@
-$headingcolor: #006655;
+$headingcolor: #ffffff;
 $hovercolor: #99ffdd;
-$selectedcolor: #77ddbb;
-$backgroundcolor: #ffffff;
-$contentcolor: $headingcolor;
-$selectedbackgroundcolor: #004433;
+$selectedcolor: #ffffff;
+$backgroundcolor: #004433;
+$contentbackgroundcolor: #ffffff;
+$selectedbackgroundcolor: #005544;
+$horizontalhoverbackgroundcolor: #009988;
+$verticalbackgroundcolor: #002211;
+$verticalhoverbackgroundcolor: #003322;
+$contentcolor: $selectedbackgroundcolor;
+$headingfontsize: 24px;
+$h1fontsize: 32px;
 
+.app-component {
+  background: $selectedbackgroundcolor;
+  min-height: 100vh;
+  margin: 0px 0px 0px 0px;
+}
 
 html, body, p {
   padding: 0px 0px 0px 0px;
@@ -16,23 +27,33 @@ h1, h2, h3, h4, h5 {
 }
 
 h1 {
-  font-size: 24px;
-  text-align: center;
-  color: $headingcolor;
+  background: $selectedbackgroundcolor;
+  color: $selectedcolor;
+  font-size: $h1fontsize;
+  text-align: left;
   font-family: sans-serif;
   font-weight: normal;
 }
 
 .content-area {
-  background: $backgroundcolor;
+  background: $contentbackgroundcolor;
   color: $contentcolor;
   min-height: 100vh;
+  padding-left: 0px;
+  padding-top: 0px;
+}
+
+.content-text {
+  padding-left: 10px;
+  padding-top: 10px;
+//  margin-left: 500px;
+//  margin-top: 500px;
 }
 
 .menu-bar {
   width: 200px;
   min-width: 200px;
-  background: $backgroundcolor;
+  background: $verticalbackgroundcolor;
   min-height: 100vh;
   float: left;
 }
@@ -46,42 +67,48 @@ h1 {
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
-  border-radius: 25px;
-  font-size: 24px;
-
--moz-user-select: none;
-   -khtml-user-select: none;
-   -webkit-user-select: none;
-
+  //border-radius: 25px;
+  font-size: $headingfontsize;
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
 }
 
 .horizontal-menu-bar {
   display: flex;
   flex-direction: row;
-  width: 70%;
+//  width: 70%;
+  width: 100%;
+  min-height: 30px;
   overflow: auto;
+  background: $selectedbackgroundcolor;
 }
 
 .horizontal-menu-item {
   cursor: pointer;
-  height: 50px;
+  height: 30px;
   display: flex;
   align-items: center;
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
-  border-radius: 25px;
-  font-size: 24px;
+  font-size: 18px;
   padding-left: 5px;
   padding-right: 5px;
-
--moz-user-select: none;
-   -khtml-user-select: none;
-   -webkit-user-select: none;
+  width: 125px;
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  background: $selectedbackgroundcolor;
 }
 
 .horizontal-menu-item-selected {
-  background: $selectedbackgroundcolor;
+  background: $headingcolor;
+  color: $selectedbackgroundcolor;
+}
+
+.horizontal-menu-item:hover {
+  background: $horizontalhoverbackgroundcolor;
   color: $selectedcolor;
 }
 
@@ -91,11 +118,8 @@ h1 {
 }
 
 .vertical-menu-item:hover {
-  background: $headingcolor;
-  color: $hovercolor;
+  background: $verticalhoverbackgroundcolor;
+//  color: $hovercolor;
 }
 
-.horizontal-menu-item:hover {
-  background: $headingcolor;
-  color: $hovercolor;
-}
+

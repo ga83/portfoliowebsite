@@ -2,6 +2,8 @@
     <h1>Games</h1>
     <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
 
+    <div class="content-text">
+
     <div *ngIf="template === 'highwayrace'" class="content">
       Highway Race is a 90s 16-bit style sprite-based racing game. It is made with Java and the LibGDX game library.
       <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.retroracerandroid2'" [sourceLink]=""></app-app-link-and-github>
@@ -12,4 +14,5 @@
       <app-app-link-and-github [appLink]="'https://trivia.plus'" [sourceLink]=""></app-app-link-and-github>
     </div>
 
+    </div>
   </div>

@@ -2,12 +2,13 @@
   <h1>Live Wallpapers</h1>
   <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
 
-  <div *ngIf="template === 'kensho'" class="content">
+    <div class="content-text">
+  <div *ngIf="template === 'kensho'">
     Kensho is a 90s-style plasma wallpaper inspired by the After Dark Satori screensaver. It is written in Java and LibGDX game framework, including shaders written in GLSL. Ports to MacOS and Linux screen savers are probable, probably using C++ or Rust.
     <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.kensholite'" [sourceLink]="'https://gitlab.com/ga83/kensholite'"></app-app-link-and-github>
   </div>
 
-  <div *ngIf="template === 'bokeh'" class="content">
+  <div *ngIf="template === 'bokeh'">
     Bokeh is a wallpaper featuring simulated "bokeh" lights. It is written in Java and LibGDX game framework.
     <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=com.beachcafesoftware.bokeh'" [sourceLink]="'https://gitlab.com/ga83/bokehwallpaper'"></app-app-link-and-github>
   </div>
@@ -37,4 +38,5 @@
     <app-app-link-and-github [appLink]="'https://play.google.com/store/apps/details?id=tux.com.citiesmuzei'" [sourceLink]="'https://gitlab.com/ga83/citiesmuzei'"></app-app-link-and-github>
   </div>
 
+</div>
 </div>

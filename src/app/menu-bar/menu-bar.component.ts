@@ -21,7 +21,9 @@ export class MenuBarComponent implements OnInit {
   constructor(public router: Router) { }
 
   ngOnInit() {
+    if(this.menuRows && this.menuRows.length > 0) {
     this.selectedString = this.menuRows[0].navTemplate;
+    }
   }
 
   public onChange(row: any): void {

@@ -15,6 +15,11 @@ export class AppComponent {
     //
   }
 
+  ngOnInit() {
+    this.selectedString = 'home';
+    this.router.navigate(['']);
+  }
+
   public openHome(): void {
     this.selectedString = 'home';
     this.router.navigate(['']);
