@@ -1,0 +1,7 @@
+<div>
+  <a href="{{ appLink }}" target="_blank">Link</a>
+  <br/>
+  <a *ngIf="sourceLink" href="{{ sourceLink }}" target="_blank">Source code</a>
+  <span *ngIf="sourceLink == ''">Source unavailable</span>
+</div>
+

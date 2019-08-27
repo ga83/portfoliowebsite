@@ -1,20 +1,20 @@
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AppLinkAndGithubComponent } from './app-link-and-github.component';
+import { LinkComponent } from './link.component';
 
-describe('AppLinkAndGithubComponent', () => {
-  let component: AppLinkAndGithubComponent;
-  let fixture: ComponentFixture<AppLinkAndGithubComponent>;
+describe('LinkComponent', () => {
+  let component: LinkComponent;
+  let fixture: ComponentFixture<LinkComponent>;
 
   beforeEach(async(() => {
     TestBed.configureTestingModule({
-      declarations: [ AppLinkAndGithubComponent ]
+      declarations: [ LinkComponent ]
     })
     .compileComponents();
   }));
 
   beforeEach(() => {
-    fixture = TestBed.createComponent(AppLinkAndGithubComponent);
+    fixture = TestBed.createComponent(LinkComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

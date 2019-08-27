@@ -10,7 +10,7 @@ import { LiveWallpapersComponent } from './live-wallpapers/live-wallpapers.compo
 import { WorkComponent } from './work/work.component';
 import { HomeComponent } from './home/home.component';
 import { MenuBarComponent } from './menu-bar/menu-bar.component';
-import { AppLinkAndGithubComponent } from './app-link-and-github/app-link-and-github.component';
+import { LinkComponent } from './link/link.component';
 import { EmptyMenuBarComponent } from './empty-menu-bar/empty-menu-bar.component';
 import { TechnologiesComponent } from './technologies/technologies.component';
 import { ContactComponent } from './contact/contact.component';
@@ -23,7 +23,7 @@ import { ContactComponent } from './contact/contact.component';
     WorkComponent,
     HomeComponent,
     MenuBarComponent,
-    AppLinkAndGithubComponent,
+    LinkComponent,
     EmptyMenuBarComponent,
     TechnologiesComponent,
     ContactComponent
