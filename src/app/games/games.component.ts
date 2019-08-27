@@ -24,7 +24,7 @@ export class GamesComponent implements OnInit {
         navTemplate: 'highwayrace'
       },
       {
-        navTitle: 'Dolphin Trivia',
+        navTitle: 'Trivia Plus',
         navTemplate: 'dolphintrivia'
       }
     ];

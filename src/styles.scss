@@ -63,7 +63,7 @@ h1 {
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
-  //border-radius: 25px;
+  border-radius: 10px 0px 0px 10px;
   font-size: $headingfontsize;
   -moz-user-select: none;
   -khtml-user-select: none;
@@ -91,11 +91,12 @@ h1 {
   font-size: 18px;
   padding-left: 5px;
   padding-right: 5px;
-  width: 125px;
+  width: 150px;
   -moz-user-select: none;
   -khtml-user-select: none;
   -webkit-user-select: none;
   background: $selectedbackgroundcolor;
+  border-radius: 6px 6px 0px 0px;
 }
 
 .horizontal-menu-item-selected {

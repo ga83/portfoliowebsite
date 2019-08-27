@@ -7,9 +7,27 @@ import { Component, OnInit } from '@angular/core';
 })
 export class WorkComponent implements OnInit {
 
+  menuRows: Array<any>;
+  template: string = '';
+
   constructor() { }
 
   ngOnInit() {
+    this.template = 'inthecode';
+    this.initMenuRows();
+  }
+
+  private initMenuRows(): void {
+    this.menuRows = [
+      {
+        navTitle: 'In The Code',
+        navTemplate: 'inthecode'
+      },
+      {
+        navTitle: 'Efficiency Leaders',
+        navTemplate: 'efficiencyleaders'
+      }
+    ];
   }
 
 }
