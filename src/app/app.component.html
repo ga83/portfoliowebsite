@@ -4,33 +4,72 @@
 
       <div>
 
-      <div class="vertical-menu-item" (click)="openHome();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'home' }">
+      <div
+      class="vertical-menu-item"
+      (click)="openHome();"
+      [ngClass]="{
+        'vertical-menu-item-selected': 'home' == selectedString,
+        'vertical-menu-item-hovered-but-not-selected': 'home' != selectedString && 'home' == hoveredString
+      }"
+      (mouseenter)="setHovered('home');"
+      (mouseleave)="setHovered(null);;"
+      >
         <div>
          Home
         </div>
        </div>
 
-        <div class="vertical-menu-item" (click)="openGames();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'games' }">
+        <div
+        class="vertical-menu-item"
+        (click)="openGames();"
+        [ngClass]="{
+          'vertical-menu-item-selected': 'games' == selectedString,
+          'vertical-menu-item-hovered-but-not-selected': 'games' != selectedString && 'games' == hoveredString
+             }"
+           (mouseenter)="setHovered('games');"
+           (mouseleave)="setHovered(null);;"
+           >
       Games
     </div>
 
-    <div class="vertical-menu-item" (click)="openLiveWallpapers();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'livewallpapers' }">
+    <div
+    class="vertical-menu-item"
+    (click)="openLiveWallpapers();"
+    [ngClass]="{
+      'vertical-menu-item-selected': 'livewallpapers' == selectedString,
+      'vertical-menu-item-hovered-but-not-selected': 'livewallpapers' != selectedString && 'livewallpapers' == hoveredString
+}"
+  (mouseenter)="setHovered('livewallpapers');"
+  (mouseleave)="setHovered(null);;"
+  >
       Live Wallpapers
       </div>
 
-      <div class="vertical-menu-item" (click)="openWork();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'work' }">
+      <div
+      class="vertical-menu-item"
+      (click)="openWork();"
+      [ngClass]="{
+        'vertical-menu-item-selected': 'work' == selectedString,
+        'vertical-menu-item-hovered-but-not-selected': 'work' != selectedString && 'work' == hoveredString
+         }"
+       (mouseenter)="setHovered('work');"
+       (mouseleave)="setHovered(null);;"
+            >
         Work
         </div>
 
-        <div class="vertical-menu-item" (click)="openTechnologies();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'technologies' }">
+        <div
+        class="vertical-menu-item"
+        (click)="openTechnologies();"
+        [ngClass]="{
+          'vertical-menu-item-selected': 'technologies' == selectedString,
+          'vertical-menu-item-hovered-but-not-selected': 'technologies' != selectedString && 'technologies' == hoveredString
+           }"
+         (mouseenter)="setHovered('technologies');"
+         (mouseleave)="setHovered(null);;"
+           >
           Technologies
         </div>
-
-        <!--
-        <div class="vertical-menu-item" (click)="openContact();" [ngClass]="{ 'vertical-menu-item-selected': selectedString == 'contact' }">
-          Contact
-        </div>
-      -->
 
         </div>
   </div>

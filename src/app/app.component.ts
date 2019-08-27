@@ -11,8 +11,15 @@ export class AppComponent {
 
   public selectedString: string;
 
+  public hoveredString;
+
   constructor(private router: Router) {
     //
+  }
+
+  public setHovered(hovered: string) {
+    console.log("setting hovered to: " + hovered);
+    this.hoveredString = hovered;
   }
 
   ngOnInit() {

@@ -114,7 +114,7 @@ h1 {
   color: $headingcolor;
 }
 
-.vertical-menu-item:hover {
+.vertical-menu-item-hovered-but-not-selected {
   background: $verticalhoverbackgroundcolor;
 }
 
@@ -123,3 +123,4 @@ hr {
   background-color: $contentcolor;
   color: $contentcolor;
 }
+
