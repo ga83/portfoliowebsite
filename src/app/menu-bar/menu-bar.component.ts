@@ -23,7 +23,6 @@ export class MenuBarComponent implements OnInit {
   constructor(public router: Router) { }
 
   public setHovered(hovered: string) {
-    console.log("setting hovered to: " + hovered);
     this.hoveredString = hovered;
   }
 

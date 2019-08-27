@@ -18,7 +18,6 @@ export class AppComponent {
   }
 
   public setHovered(hovered: string) {
-    console.log("setting hovered to: " + hovered);
     this.hoveredString = hovered;
   }
 
