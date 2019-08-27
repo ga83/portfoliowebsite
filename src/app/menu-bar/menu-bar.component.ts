@@ -18,11 +18,18 @@ export class MenuBarComponent implements OnInit {
 
   public selectedString;
 
+  public hoveredString;
+
   constructor(public router: Router) { }
 
+  public setHovered(hovered: string) {
+    console.log("setting hovered to: " + hovered);
+    this.hoveredString = hovered;
+  }
+
   ngOnInit() {
-    if(this.menuRows && this.menuRows.length > 0) {
-    this.selectedString = this.menuRows[0].navTemplate;
+    if (this.menuRows && this.menuRows.length > 0) {
+      this.selectedString = this.menuRows[0].navTemplate;
     }
   }
 

@@ -13,9 +13,19 @@ export class LinkComponent implements OnInit {
   @Input()
   sourceLink: string;
 
+  @Input()
+  linkTextInput: string;
+
+  linkText: string;
+
   constructor() { }
 
   ngOnInit() {
+    if(!this.linkTextInput) {
+      this.linkText = 'Link';
+    } else {
+      this.linkText = this.linkTextInput;
+    }
   }
 
 }
