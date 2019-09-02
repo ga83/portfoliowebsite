@@ -13,16 +13,20 @@ export class GamesComponent implements OnInit {
   constructor() { }
 
   ngOnInit() {
-    this.template = 'highwayrace';
+    this.template = 'dolphintrivia';
     this.initMenuRows();
   }
 
   private initMenuRows(): void {
     this.menuRows = [
+
+      /*
       {
         navTitle: 'Highway Race',
         navTemplate: 'highwayrace'
       },
+      */
+
       {
         navTitle: 'Trivia Plus',
         navTemplate: 'dolphintrivia'

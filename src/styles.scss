@@ -73,7 +73,6 @@ h1 {
 .horizontal-menu-bar {
   display: flex;
   flex-direction: row;
-//  width: 70%;
   width: 100%;
   min-height: 30px;
   overflow: auto;
@@ -88,7 +87,7 @@ h1 {
   justify-content: center;
   color: $headingcolor;
   font-family: sans-serif;
-  font-size: 18px;
+  font-size: 16px;
   padding-left: 5px;
   padding-right: 5px;
   width: 150px;
