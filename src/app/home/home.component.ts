@@ -1,4 +1,6 @@
 import { Component, OnInit } from '@angular/core';
+import { TechnologyRow } from '../technology-row';
+
 
 @Component({
   selector: 'app-home',
@@ -7,7 +9,15 @@ import { Component, OnInit } from '@angular/core';
 })
 export class HomeComponent implements OnInit {
 
-  constructor() { }
+  technologyRows: TechnologyRow[];
+
+  constructor() {
+    this.technologyRows = [
+      { image: 'logo-angular.png',
+        link: 'https://angular.io/' }
+    ];
+
+   }
 
   ngOnInit() {
   }

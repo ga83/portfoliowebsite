@@ -15,6 +15,8 @@ import { EmptyMenuBarComponent } from './empty-menu-bar/empty-menu-bar.component
 import { TechnologiesComponent } from './technologies/technologies.component';
 import { ContactComponent } from './contact/contact.component';
 import { ReactiveFormsModule } from '@angular/forms';
+import { TechnologyCollageComponent } from './technology-collage/technology-collage.component';
+import { LinkCollageComponent } from './link-collage/link-collage.component';
 
 @NgModule({
   declarations: [
@@ -27,7 +29,9 @@ import { ReactiveFormsModule } from '@angular/forms';
     LinkComponent,
     EmptyMenuBarComponent,
     TechnologiesComponent,
-    ContactComponent
+    ContactComponent,
+    TechnologyCollageComponent,
+    LinkCollageComponent
   ],
   imports: [
     BrowserModule,
