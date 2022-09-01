@@ -4,9 +4,21 @@
 
     <div class="content-text">
 
-      <b>Email:</b> I enjoy using LibGDX to create games and live wallpapers. It is a Java-based game framework with native OpenGL bindings. This design makes it easy to use and performant.
+      <form [formGroup]="contactForm" (ngSubmit)="submitMessage()">
+      <table>
+        <tr>
+          <th>Your email address:</th><td><input email="true" type="email" formControlName="email" class="form-control"></td>
+        </tr>
+        <tr>
+          <th>Your message:</th><td><textarea class="form-control no-resize" cols="40" rows="10" formControlName="message"></textarea></td>
+        </tr>
+        <tr>
+          <th></th><td> <div class="button" class="submit-contact"
+            name="submitmessage">Send Message</div></td>
+        </tr>
+      </table>
+      </form>
       <br/>
-      <b>Experience:</b> 6 years on personal projects.
 
       <hr/>
 

@@ -135,3 +135,15 @@ hr {
   color: $contentcolor;
 }
 
+.no-resize {
+  resize: none;
+}
+
+.submit-contact {
+  background-color:rgb(0.0, 128, 255);
+  color: rgb(255,255,255);
+  padding: 10px;
+  border-radius: 10px;
+  display:inline-block;
+  
+}

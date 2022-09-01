@@ -45,6 +45,7 @@
       Live Wallpapers
       </div>
 
+      <!--
       <div
       class="vertical-menu-item"
       (click)="openWork();"
@@ -70,6 +71,21 @@
            >
           Technologies
         </div>
+      -->
+
+<div
+  class="vertical-menu-item"
+  (click)="openContact();"
+  [ngClass]="{
+    'vertical-menu-item-selected': 'contact' == selectedString,
+    'vertical-menu-item-hovered-but-not-selected': 'contact' != selectedString && 'contact' == hoveredString
+     }"
+   (mouseenter)="setHovered('contact');"
+   (mouseleave)="setHovered(null);;"
+     >
+    Contact
+
+</div>
 
         </div>
   </div>
