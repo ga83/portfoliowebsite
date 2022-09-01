@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { TechnologyRow } from '../technology-row';
+import { LinkRow } from '../link-row';
 
 
 @Component({
@@ -10,12 +11,10 @@ import { TechnologyRow } from '../technology-row';
 export class HomeComponent implements OnInit {
 
   technologyRows: TechnologyRow[];
+  linkRows: LinkRow[];
 
   constructor() {
-    this.technologyRows = [
-      { image: 'logo-angular.png',
-        link: 'https://angular.io/' }
-    ];
+    this.technologyRows = [ TechnologyRow.angularRow, TechnologyRow.golangRow ];
 
    }
 

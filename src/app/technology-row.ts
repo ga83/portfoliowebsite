@@ -1,4 +1,12 @@
 export class TechnologyRow {
+
+    // the images and links are always the same, because they are just just the technology's homepage.
+    static angularRow: TechnologyRow = { image: 'logo-angular.png', link: 'https://angular.io/' };
+    static libgdxRow: TechnologyRow = { image: 'logo-libgdx.png', link: 'https://libgdx.com/' };
+    static blenderRow: TechnologyRow = { image: 'logo-blender.png', link: 'https://www.blender.org/' };
+    static mysqlRow: TechnologyRow = { image: 'logo-mysql.png', link: 'https://www.mysql.com/' };
+    static golangRow: TechnologyRow = { image: 'logo-golang.png', link: 'https://go.dev/' };
+
     public image: string;
     public link: string;
 }

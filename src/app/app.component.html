@@ -73,6 +73,19 @@
         </div>
       -->
 
+      <div
+      class="vertical-menu-item"
+      (click)="open3dModels();"
+      [ngClass]="{
+        'vertical-menu-item-selected': '3dmodels' == selectedString,
+        'vertical-menu-item-hovered-but-not-selected': '3dmodels' != selectedString && '3dmodels' == hoveredString
+  }"
+    (mouseenter)="setHovered('3dmodels');"
+    (mouseleave)="setHovered(null);;"
+    >
+        3D Models
+        </div>  
+
 <div
   class="vertical-menu-item"
   (click)="openContact();"
