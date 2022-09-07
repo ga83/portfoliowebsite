@@ -6,7 +6,12 @@
 
     <div *ngIf="template === 'dolphintrivia'" class="content">
       Trivia Plus is a multiple-choice, multiplayer trivia game. The back end is written in Golang. The front end is written in Angular, but an Android mobile front end is planned, probably using the Android standard library.
+<!--
       <app-link [appLink]="'https://trivia.plus'" [sourceLink]="''"></app-link>
+-->
+      <app-technology-collage [technologyRows]="this.triviaTechnologyRows"></app-technology-collage>
+      <app-link-collage [linkRows]="this.triviaLinkRows"></app-link-collage>
+
     </div>
 
     </div>

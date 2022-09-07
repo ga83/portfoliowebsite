@@ -1,4 +1,7 @@
 import { Component, OnInit } from '@angular/core';
+import { TechnologyRow } from '../technology-row';
+import { LinkRow } from '../link-row';
+
 
 @Component({
   selector: 'app-games',
@@ -7,10 +10,19 @@ import { Component, OnInit } from '@angular/core';
 })
 export class GamesComponent implements OnInit {
 
+  triviaTechnologyRows: TechnologyRow[];
+  triviaLinkRows: LinkRow[];
+
+  triviaLink: string = 'https://www.dolphintrivia.com';
+
   menuRows: Array<any>;
   template: string = '';
 
-  constructor() { }
+  constructor() { 
+    this.triviaTechnologyRows = [TechnologyRow.angularRow, TechnologyRow.golangRow, TechnologyRow.mysqlRow];
+    this.triviaLinkRows = [new LinkRow(LinkRow.dolphinImage, this.triviaLink)];
+
+  }
 
   ngOnInit() {
     this.template = 'dolphintrivia';
