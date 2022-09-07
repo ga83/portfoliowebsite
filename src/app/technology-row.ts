@@ -6,7 +6,10 @@ export class TechnologyRow {
     static blenderRow: TechnologyRow = { image: 'logo-blender.png', link: 'https://www.blender.org/' };
     static mysqlRow: TechnologyRow = { image: 'logo-mysql.png', link: 'https://www.mysql.com/' };
     static golangRow: TechnologyRow = { image: 'logo-golang.png', link: 'https://go.dev/' };
-
+    static javaRow: TechnologyRow = { image: 'logo-java.png', link: 'https://www.java.com/' };
+    static openGlRow: TechnologyRow = { image: 'logo-opengl.jpg', link: 'https://www.opengl.org/' };
+    static phpRow: TechnologyRow = { image: 'logo-php.png', link: 'https://www.php.net/' };
+   
     public image: string;
     public link: string;
 }

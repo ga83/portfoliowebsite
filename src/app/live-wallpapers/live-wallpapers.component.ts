@@ -1,4 +1,6 @@
 import { Component, OnInit, ViewChild } from '@angular/core';
+import { LinkRow } from '../link-row';
+import { TechnologyRow } from '../technology-row';
 import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 
 @Component({
@@ -8,10 +10,66 @@ import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 })
 export class LiveWallpapersComponent implements OnInit {
 
+  kenshoTechnologyRows: TechnologyRow[];
+  kenshoLinkRows: LinkRow[];
+  kenshoPlayLink: string = 'https://play.google.com/store/apps/details?id=com.beachcafesoftware.kensholite';
+  kenshoGitlabLink: string = 'https://gitlab.com/ga83/kensholite';
+
+  bokehTechnologyRows: TechnologyRow[];
+  bokehLinkRows: LinkRow[];
+  bokehPlayLink: string = 'https://play.google.com/store/apps/details?id=com.beachcafesoftware.bokeh';
+  bokehGitlabLink: string = 'https://gitlab.com/ga83/bokehwallpaper';
+
+  ribbonsTechnologyRows: TechnologyRow[];
+  ribbonsLinkRows: LinkRow[];
+  ribbonsPlayLink: string = 'https://play.google.com/store/apps/details?id=com.beachcafesoftware.ribbons';
+  ribbonsGitlabLink: string = 'https://gitlab.com/ga83/ribbons';
+
+  collageTechnologyRows: TechnologyRow[];
+  collageLinkRows: LinkRow[];
+  collagePlayLink: string = 'https://play.google.com/store/apps/details?id=com.tuxware.collage';
+  collageGitlabLink: string = 'https://gitlab.com/ga83/collagewallpaper';
+
+  tilesTechnologyRows: TechnologyRow[];
+  tilesLinkRows: LinkRow[];
+  tilesPlayLink: string = 'https://play.google.com/store/apps/details?id=com.tuxware.mesh';
+  tilesGitlabLink: string = 'https://gitlab.com/ga83/tiles';
+
+  nasaTechnologyRows: TechnologyRow[];
+  nasaLinkRows: LinkRow[];
+  nasaPlayLink: string = 'https://play.google.com/store/apps/details?id=com.tux.nasaapodmuzei';
+  nasaGitlabLink: string = 'https://gitlab.com/ga83/nasaapodmuzei';
+
+  citiesTechnologyRows: TechnologyRow[];
+  citiesLinkRows: LinkRow[];
+  citiesPlayLink: string = 'https://play.google.com/store/apps/details?id=tux.com.citiesmuzei';
+  citiesGitlabLink: string = 'https://gitlab.com/ga83/citiesmuzei';
+
   menuRows: Array<any>;
   template: string = '';
 
-  constructor() { }
+  constructor() { 
+    this.kenshoTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
+    this.kenshoLinkRows = [new LinkRow(LinkRow.playImage, this.kenshoPlayLink), new LinkRow(LinkRow.gitlabImage, this.kenshoGitlabLink)];
+
+    this.bokehTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
+    this.bokehLinkRows = [new LinkRow(LinkRow.playImage, this.bokehPlayLink), new LinkRow(LinkRow.gitlabImage, this.bokehGitlabLink)];
+
+    this.ribbonsTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
+    this.ribbonsLinkRows = [new LinkRow(LinkRow.playImage, this.ribbonsPlayLink), new LinkRow(LinkRow.gitlabImage, this.ribbonsGitlabLink)];
+
+    this.collageTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
+    this.collageLinkRows = [new LinkRow(LinkRow.playImage, this.collagePlayLink), new LinkRow(LinkRow.gitlabImage, this.collageGitlabLink)];
+
+    this.tilesTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
+    this.tilesLinkRows = [new LinkRow(LinkRow.playImage, this.tilesPlayLink), new LinkRow(LinkRow.gitlabImage, this.tilesGitlabLink)];
+
+    this.nasaTechnologyRows = [TechnologyRow.javaRow];
+    this.nasaLinkRows = [new LinkRow(LinkRow.playImage, this.nasaPlayLink), new LinkRow(LinkRow.gitlabImage, this.nasaGitlabLink)];
+
+    this.citiesTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.phpRow, TechnologyRow.mysqlRow];
+    this.citiesLinkRows = [new LinkRow(LinkRow.playImage, this.citiesPlayLink), new LinkRow(LinkRow.gitlabImage, this.citiesGitlabLink)];
+  }
 
   ngOnInit() {
     this.template = 'kensho';
