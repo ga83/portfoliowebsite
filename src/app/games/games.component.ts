@@ -12,16 +12,21 @@ export class GamesComponent implements OnInit {
 
   triviaTechnologyRows: TechnologyRow[];
   triviaLinkRows: LinkRow[];
-
   triviaLink: string = 'https://www.dolphintrivia.com';
+
+  highwayTechnologyRows: TechnologyRow[];
+  highwayLinkRows: LinkRow[];
+  highwayLink: string = 'https://play.google.com/store/apps/details?id=com.beachcafesoftware.retroracerandroid2'
 
   menuRows: Array<any>;
   template: string = '';
 
   constructor() { 
-    this.triviaTechnologyRows = [TechnologyRow.angularRow, TechnologyRow.golangRow, TechnologyRow.mysqlRow];
+    this.triviaTechnologyRows = [TechnologyRow.typescriptRow, TechnologyRow.angularRow, TechnologyRow.golangRow, TechnologyRow.mysqlRow];
     this.triviaLinkRows = [new LinkRow(LinkRow.dolphinImage, this.triviaLink)];
 
+    this.highwayTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow];
+    this.highwayLinkRows = [new LinkRow(LinkRow.playImage, this.highwayLink)];
   }
 
   ngOnInit() {
@@ -31,17 +36,13 @@ export class GamesComponent implements OnInit {
 
   private initMenuRows(): void {
     this.menuRows = [
-
-      /*
-      {
-        navTitle: 'Highway Race',
-        navTemplate: 'highwayrace'
-      },
-      */
-
       {
         navTitle: 'Trivia Plus',
         navTemplate: 'dolphintrivia'
+      },
+      {
+        navTitle: 'Highway Race',
+        navTemplate: 'highwayrace'
       }
     ];
   }

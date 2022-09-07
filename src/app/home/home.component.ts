@@ -15,7 +15,7 @@ export class HomeComponent implements OnInit {
   portfolioLink: string = "https://gitlab.com/ga83/portfoliowebsite";
 
   constructor() {
-    this.technologyRows = [TechnologyRow.angularRow, TechnologyRow.golangRow];
+    this.technologyRows = [TechnologyRow.typescriptRow, TechnologyRow.angularRow, TechnologyRow.golangRow];
     this.linkRows = [new LinkRow(LinkRow.gitlabImage, this.portfolioLink)];
 
    }
