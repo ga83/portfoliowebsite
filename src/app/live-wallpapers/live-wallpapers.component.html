@@ -4,44 +4,44 @@
 
     <div class="content-text">
   <div *ngIf="template === 'kensho'">
-    Kensho is a 90s-style plasma wallpaper. It is written in Java and LibGDX game framework, including shaders written in GLSL. Ports to MacOS and Linux screen savers are planned, probably using C++ or Rust.
-    <app-technology-collage [technologyRows]="this.kenshoTechnologyRows"></app-technology-collage>
+    Kensho is a 90s-style plasma wallpaper.
+        <app-technology-collage [technologyRows]="this.kenshoTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.kenshoLinkRows"></app-link-collage>
 
   </div>
 
   <div *ngIf="template === 'bokeh'">
-    Bokeh is a wallpaper featuring simulated "bokeh" lights. It is written in Java and LibGDX game framework.
+    Bokeh is a wallpaper featuring simulated bokeh lights.
     <app-technology-collage [technologyRows]="this.bokehTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.bokehLinkRows"></app-link-collage>
   </div>
 
   <div *ngIf="template === 'ribbons'">
-    Ribbons is a wallpaper inspired by the Windows Ribbons screensaver. It is written in Java and LibGDX game framework, including shaders written in GLSL. Ports to MacOS and Linux screen savers are planned, probably using C++ or Rust.
+    Ribbons is a wallpaper inspired by the Windows Ribbons screensaver.
     <app-technology-collage [technologyRows]="this.ribbonsTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.ribbonsLinkRows"></app-link-collage>
   </div>
 
   <div *ngIf="template === 'collage'">
-    Collage displays pictures from a folder of your choice. It is written in Java and LibGDX game framework. Ports to MacOS and Linux screen savers are planned, probably using C++ or Rust.
+    Collage displays pictures from a folder of your choice.
     <app-technology-collage [technologyRows]="this.collageTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.collageLinkRows"></app-link-collage>
   </div>
 
   <div *ngIf="template === 'tiles'">
-    Tiles displays 3D tiles with multiple configurable options. It is written in Java and LibGDX game framework, including shaders written in GLSL.
+    Tiles displays 3D tiles with multiple configurable options. 
     <app-technology-collage [technologyRows]="this.tilesTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.tilesLinkRows"></app-link-collage>
   </div>
 
   <div *ngIf="template === 'muzei_nasa'">
-    NASA Astronomy Picture of the Day (APOD) is a Muzei Live Wallpaper plugin for Android. It retrieves past NASA Pictures of the Day by calling the NASA API. It is written in Java.
+    NASA Astronomy Picture of the Day (APOD) is a Muzei Live Wallpaper plugin for Android. It retrieves past NASA Pictures of the Day from the NASA API.
     <app-technology-collage [technologyRows]="this.nasaTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.nasaLinkRows"></app-link-collage>
   </div>
 
   <div *ngIf="template === 'muzei_cities'">
-    World Cities is a Muzei Live Wallpaper plugin for Android. It calls a custom API on my server which returns Flickr Photo ID's of city photos licenced under Creative Commons, before downloading the images directly from Flickr. It is written in Java.
+    World Cities is a Muzei Live Wallpaper plugin for Android. It calls a custom API which returns Flickr photos.
     <app-technology-collage [technologyRows]="this.citiesTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.citiesLinkRows"></app-link-collage>
   </div>
