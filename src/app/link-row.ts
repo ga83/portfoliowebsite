@@ -6,4 +6,9 @@ export class LinkRow {
 
     public image: string;
     public link: string;
+
+    constructor(image: string, link: string) {
+        this.image = image;
+        this.link = link;
+    }
 }

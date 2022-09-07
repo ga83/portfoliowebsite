@@ -1,4 +1,6 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
+import { LinkRow } from '../link-row';
+
 
 @Component({
   selector: 'app-link-collage',
@@ -6,6 +8,9 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./link-collage.component.scss']
 })
 export class LinkCollageComponent implements OnInit {
+
+  @Input()
+  linkRows: LinkRow[];
 
   constructor() { }
 

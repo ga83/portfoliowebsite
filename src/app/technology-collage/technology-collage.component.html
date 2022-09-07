@@ -1,5 +1,14 @@
-<div>
-    <div *ngFor="let technologyRow of technologyRows">
-        <a href="{{technologyRow.link}}" target="_blank"><img src="/assets/{{technologyRow.image}}"></a>
+<div class="technology-row">
+    <div class="thumbnail">
+        <img class="thumbnail" src="/assets/logo-technologies.png">        
+    </div>
+    <div *ngFor="let technologyRow of technologyRows" class="thumbnail">
+       <!-- 
+        <a class="thumbnail" href="{{technologyRow.link}}" target="_blank">
+        -->
+            <img class="thumbnail" src="/assets/{{technologyRow.image}}">
+        <!--
+        </a>
+    -->
     </div>
 </div>

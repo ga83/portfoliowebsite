@@ -1,3 +1,8 @@
-<div>
-    
+<div class="link-row">
+    <div class="thumbnail">
+        <img class="thumbnail" src="/assets/logo-links.png">        
+    </div>
+    <div *ngFor="let linkRow of linkRows" class="thumbnail">
+        <a class="thumbnail" href="{{linkRow.link}}" target="_blank"><img class="thumbnail" src="/assets/{{linkRow.image}}"></a>
+    </div>
 </div>
