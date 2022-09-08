@@ -97,7 +97,11 @@ func processContact(w http.ResponseWriter, r *http.Request) {
 	var email = r.Form.Get("email")
 	var message = r.Form.Get("message")
 
-	log.Print("contact captured " + name + ", " + email + ":\n" + message)
+//	log.Print("contact captured:" + name + ", " + email + ":\n" + message)
+  log.Print("contact captured:")
+  log.Print(name)
+  log.Print(email)
+  log.Print(message)
 
 	var signupResponse SignupResponse
 	var success string = ""

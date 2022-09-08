@@ -1,1 +1,3 @@
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
+
+name, email and message are not being received by the go program. all undefined.

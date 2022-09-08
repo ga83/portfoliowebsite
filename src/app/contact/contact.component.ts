@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, ReactiveFormsModule, FormControl } from '@angular/forms';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
+import { Validators } from '@angular/forms';
 
 
 @Component({
@@ -18,12 +19,13 @@ export class ContactComponent implements OnInit {
   public contactForm: FormGroup;
 
   httpOptions = {
-    headers: new HttpHeaders({ 'Content-Type' : 'application/x-www-form-urlencoded' })
-};
+    headers: new HttpHeaders({ 'Content-Type': 'application/x-www-form-urlencoded' })
+  };
 
   public email: string;
   public name: string;
   public message: string;
+  public invalid: boolean = false;
 
 
   constructor(
@@ -32,13 +34,13 @@ export class ContactComponent implements OnInit {
     if (this.CONGIGURE_FOR_SERVER === true) {
       this.IP = 'guyaaltonen.dev';
       this.PROTOCOL = 'https://';
-     } else {
-       this.IP = 'localhost';
-       this.PROTOCOL = 'http://';
-     }
+    } else {
+      this.IP = 'localhost';
+      this.PROTOCOL = 'http://';
+    }
 
-     this.signupUrl = this.PROTOCOL + this.IP + ':6969/contact';
-   }
+    this.signupUrl = this.PROTOCOL + this.IP + ':6969/contact';
+  }
 
   ngOnInit() {
     this.initialiseFormGroup();
@@ -46,33 +48,40 @@ export class ContactComponent implements OnInit {
 
   private initialiseFormGroup(): void {
     this.contactForm = new FormGroup({
-       email: new FormControl(),
-       message: new FormControl()
-      
-      });
+      name: new FormControl(),
+      email: new FormControl('',
+      [
+        Validators.required,
+        Validators.pattern("^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$")
+      ]),
+      message: new FormControl()
+    });
   }
 
   public sendMessage(): void {
-    let signupData = { 'email' : this.email, 'name' : this.name, 'message' : this.message };
-        this.http.post(this.signupUrl, this.getFormUrlEncoded(signupData), this.httpOptions).subscribe(
-          (success) => {
-            console.log("success: " + JSON.stringify(success));
-          },
-          (error) => {
-            console.log("error: " + JSON.stringify(error));
-          }
-        );    
+    console.log("sending message");
+
+    let contactData = { 'email': this.email, 'name': this.name, 'message': this.message };
+
+    this.http.post(this.signupUrl, this.getFormUrlEncoded(contactData), this.httpOptions).subscribe(
+      (success) => {
+        console.log("success: " + JSON.stringify(success));
+      },
+      (error) => {
+        console.log("error: " + JSON.stringify(error));
+      }
+    );
   }
 
-    getFormUrlEncoded(toConvert) {
-		const formBody = [];
-		for (const property in toConvert) {
-			const encodedKey = encodeURIComponent(property);
-			const encodedValue = encodeURIComponent(toConvert[property]);
-			formBody.push(encodedKey + '=' + encodedValue);
-		}
-		return formBody.join('&');
-	}
+  getFormUrlEncoded(toConvert) {
+    const formBody = [];
+    for (const property in toConvert) {
+      const encodedKey = encodeURIComponent(property);
+      const encodedValue = encodeURIComponent(toConvert[property]);
+      formBody.push(encodedKey + '=' + encodedValue);
+    }
+    return formBody.join('&');
+  }
 
 
 

@@ -4,8 +4,11 @@
 
     <div class="content-text">
 
-      <form [formGroup]="contactForm" (ngSubmit)="submitMessage()">
+      <form [formGroup]="contactForm" (ngSubmit)="sendMessage()">
       <table>
+        <tr>
+          <th>Your name:</th><td><input formControlName="name" class="form-control"></td>
+        </tr>
         <tr>
           <th>Your email address:</th><td><input email="true" type="email" formControlName="email" class="form-control"></td>
         </tr>
@@ -13,8 +16,8 @@
           <th>Your message:</th><td><textarea class="form-control no-resize" cols="40" rows="10" formControlName="message"></textarea></td>
         </tr>
         <tr>
-          <th></th><td> <div class="button" class="submit-contact"
-            name="submitmessage" (click)="sendMessage()">Send Message</div></td>
+          <th></th><td> <button class="button" type="submit" class="submit-contact"
+            name="submitmessage" [disabled]="invalid">Send Message</button></td>
         </tr>
       </table>
       </form>
