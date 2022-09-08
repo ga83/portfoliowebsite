@@ -37,7 +37,7 @@ export class ContactComponent implements OnInit {
        this.PROTOCOL = 'http://';
      }
 
-     this.signupUrl = this.PROTOCOL + this.IP + ':6969/trivia/signup';
+     this.signupUrl = this.PROTOCOL + this.IP + ':6969/contact';
    }
 
   ngOnInit() {
@@ -55,8 +55,11 @@ export class ContactComponent implements OnInit {
   public sendMessage(): void {
     let signupData = { 'email' : this.email, 'name' : this.name, 'message' : this.message };
         this.http.post(this.signupUrl, this.getFormUrlEncoded(signupData), this.httpOptions).subscribe(
-          success => {
-            console.log("success: " + success);
+          (success) => {
+            console.log("success: " + JSON.stringify(success));
+          },
+          (error) => {
+            console.log("error: " + JSON.stringify(error));
           }
         );    
   }

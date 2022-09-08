@@ -126,6 +126,8 @@ func sendContactEmail(name string, email string, message string) string {
 
 	log.Println("EP: sendContactEmail")
 
+  log.Println("sendgrid key: " + CONFIG_SENDGRID_API_KEY);
+
 	from := mail.NewEmail("Portfolio Contact Bot", "triviabot@trivia.plus")
 	subject := "Portfolio - Contact"
 	to := mail.NewEmail(CONFIG_EMAIL_RECEIVER, email)
