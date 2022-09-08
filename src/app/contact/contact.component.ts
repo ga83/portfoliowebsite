@@ -1,5 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, ReactiveFormsModule, FormControl } from '@angular/forms';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
+
 
 @Component({
   selector: 'app-contact',
@@ -8,9 +10,35 @@ import { FormGroup, ReactiveFormsModule, FormControl } from '@angular/forms';
 })
 export class ContactComponent implements OnInit {
 
+  private CONGIGURE_FOR_SERVER: boolean = false;
+  private IP: string;
+  private PROTOCOL: string;
+
+  private signupUrl: string;
   public contactForm: FormGroup;
 
-  constructor() { }
+  httpOptions = {
+    headers: new HttpHeaders({ 'Content-Type' : 'application/x-www-form-urlencoded' })
+};
+
+  public email: string;
+  public name: string;
+  public message: string;
+
+
+  constructor(
+    private http: HttpClient
+  ) {
+    if (this.CONGIGURE_FOR_SERVER === true) {
+      this.IP = 'guyaaltonen.dev';
+      this.PROTOCOL = 'https://';
+     } else {
+       this.IP = 'localhost';
+       this.PROTOCOL = 'http://';
+     }
+
+     this.signupUrl = this.PROTOCOL + this.IP + ':6969/trivia/signup';
+   }
 
   ngOnInit() {
     this.initialiseFormGroup();
@@ -25,8 +53,23 @@ export class ContactComponent implements OnInit {
   }
 
   public sendMessage(): void {
-    console.log("sendmessage");
+    let signupData = { 'email' : this.email, 'name' : this.name, 'message' : this.message };
+        this.http.post(this.signupUrl, this.getFormUrlEncoded(signupData), this.httpOptions).subscribe(
+          success => {
+            console.log("success: " + success);
+          }
+        );    
   }
+
+    getFormUrlEncoded(toConvert) {
+		const formBody = [];
+		for (const property in toConvert) {
+			const encodedKey = encodeURIComponent(property);
+			const encodedValue = encodeURIComponent(toConvert[property]);
+			formBody.push(encodedKey + '=' + encodedValue);
+		}
+		return formBody.join('&');
+	}
 
 
 

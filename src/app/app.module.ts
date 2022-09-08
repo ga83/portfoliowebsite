@@ -18,6 +18,8 @@ import { ReactiveFormsModule } from '@angular/forms';
 import { TechnologyCollageComponent } from './technology-collage/technology-collage.component';
 import { LinkCollageComponent } from './link-collage/link-collage.component';
 
+import { HttpClientModule } from '@angular/common/http';
+
 @NgModule({
   declarations: [
     AppComponent,
@@ -37,7 +39,8 @@ import { LinkCollageComponent } from './link-collage/link-collage.component';
     BrowserModule,
     AppRoutingModule,
     SidebarModule.forRoot(),
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    HttpClientModule,
   ],
   providers: [],
   bootstrap: [AppComponent]

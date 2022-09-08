@@ -1,0 +1,1 @@
+contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
