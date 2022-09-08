@@ -59,9 +59,17 @@ export class ContactComponent implements OnInit {
   }
 
   public sendMessage(): void {
-    console.log("sending message");
+    console.log("sending message2");
 
-    let contactData = { 'email': this.email, 'name': this.name, 'message': this.message };
+   // console.log(JSON.stringify(this.contactForm));
+
+    let contactData = { 
+      'email': this.contactForm.get('email').value,
+     'name': this.contactForm.get('name').value, 
+     'message': this.contactForm.get('message').value 
+    };
+
+    console.log(JSON.stringify(contactData));
 
     this.http.post(this.signupUrl, this.getFormUrlEncoded(contactData), this.httpOptions).subscribe(
       (success) => {
