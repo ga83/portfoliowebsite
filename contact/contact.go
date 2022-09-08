@@ -61,7 +61,7 @@ func main() {
 	CONFIG_KEY_LOCATION = configuration.KeyLocation
 	CONFIG_USING_TLS = configuration.UsingTls
 	CONFIG_SENDGRID_API_KEY = configuration.SendgridApiKey
-
+  CONFIG_EMAIL_RECEIVER = configuration.EmailReceiver
 
 	http.HandleFunc("/contact",
 		func(w http.ResponseWriter, r *http.Request) {
@@ -132,10 +132,10 @@ func sendContactEmail(name string, email string, message string) string {
 
   log.Println("sendgrid key: " + CONFIG_SENDGRID_API_KEY);
 
-	from := mail.NewEmail("Portfolio Contact Bot", "triviabot@trivia.plus")
+	from := mail.NewEmail("Portfolio Bot", "portfolio-contact-bot@guyaaltonen.dev")
 	subject := "Portfolio - Contact"
-	to := mail.NewEmail(CONFIG_EMAIL_RECEIVER, email)
-	plainTextContent := message
+	to := mail.NewEmail("Software 29843", CONFIG_EMAIL_RECEIVER)
+	plainTextContent := "name: " + name + "\nemail: " + email + "\nmessage: " + message
 	htmlContent := ""
 	emailMessage := mail.NewSingleEmail(from, subject, to, plainTextContent, htmlContent)
 	client := sendgrid.NewSendClient(CONFIG_SENDGRID_API_KEY)
