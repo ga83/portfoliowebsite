@@ -3,3 +3,7 @@ contact.conf is located in ~/conf , an absolute path location, to completely avo
 Need to verify email sender on sendgrid. Look into options for own domains.
 
 Make service to restart contact.go if it goes down.
+
+Contact form says "success" even if the form isn't filled properly, eg without all fields full.
+
+Need basic email address validation and disabling of submit button until "valid".
