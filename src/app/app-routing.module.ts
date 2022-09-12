@@ -7,6 +7,7 @@ import { WorkComponent } from './work/work.component';
 import { HomeComponent } from './home/home.component';
 import { TechnologiesComponent } from './technologies/technologies.component';
 import { ContactComponent } from './contact/contact.component';
+import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.component';
 
 
 const routes: Routes = [
@@ -16,6 +17,7 @@ const routes: Routes = [
   { path: 'work', component: WorkComponent },
   { path: 'technologies', component: TechnologiesComponent },
   { path: 'contact', component: ContactComponent },
+  { path: 'threedgraphics', component: ThreeDGraphicsComponent },
 ];
 
 

@@ -14,6 +14,9 @@ export class HomeComponent implements OnInit {
   linkRows: LinkRow[];
   portfolioLink: string = "https://gitlab.com/ga83/portfoliowebsite";
 
+  menuRows: Array<any>;
+  template: string = '';
+
   constructor() {
     this.technologyRows = [TechnologyRow.typescriptRow, TechnologyRow.angularRow, TechnologyRow.golangRow];
     this.linkRows = [new LinkRow(LinkRow.gitlabImage, this.portfolioLink)];
@@ -21,6 +24,15 @@ export class HomeComponent implements OnInit {
    }
 
   ngOnInit() {
+  }
+
+  private initMenuRows(): void {
+    this.menuRows = [
+      {
+        navTitle: 'Home',
+        navTemplate: 'home'
+      }
+      ];
   }
 
 }

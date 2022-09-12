@@ -41,7 +41,12 @@ export class AppComponent {
     this.router.navigate(['livewallpapers']);
   }
 
-  public openWork(): void {
+  public open3dGraphics(): void {
+    this.selectedString = 'threedgraphics';
+    this.router.navigate(['threedgraphics']);
+  }
+
+    public openWork(): void {
     this.selectedString = 'work';
     this.router.navigate(['work']);
   }

@@ -1,0 +1,21 @@
+<div class="content-area">
+    <h1>3D Graphics</h1>
+    <app-menu-bar [menuRows]='menuRows' (selected)='template=$event'></app-menu-bar>
+
+    <div class="content-text">
+
+    <div *ngIf="template === 'models'" class="content">
+      3D models made in Blender.
+      <app-technology-collage [technologyRows]="this.modelTechnologyRows"></app-technology-collage>
+      <app-link-collage [linkRows]="this.modelLinkRows"></app-link-collage>
+    </div>
+
+    <div *ngIf="template === 'animation'" class="content">
+        3D animations made in Blender.
+      <app-technology-collage [technologyRows]="this.animationTechnologyRows"></app-technology-collage>
+      <app-link-collage [linkRows]="this.animationLinkRows"></app-link-collage>
+    </div>
+
+
+    </div>
+  </div>

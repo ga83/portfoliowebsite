@@ -19,6 +19,7 @@ import { TechnologyCollageComponent } from './technology-collage/technology-coll
 import { LinkCollageComponent } from './link-collage/link-collage.component';
 
 import { HttpClientModule } from '@angular/common/http';
+import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.component';
 
 @NgModule({
   declarations: [
@@ -33,7 +34,8 @@ import { HttpClientModule } from '@angular/common/http';
     TechnologiesComponent,
     ContactComponent,
     TechnologyCollageComponent,
-    LinkCollageComponent
+    LinkCollageComponent,
+    ThreeDGraphicsComponent
   ],
   imports: [
     BrowserModule,

@@ -31,6 +31,9 @@ export class ContactComponent implements OnInit {
   public message: string;
   public invalid: boolean = false;
 
+  menuRows: Array<any>;
+  template: string = '';
+
 
   constructor(
     private http: HttpClient
@@ -49,6 +52,8 @@ export class ContactComponent implements OnInit {
   ngOnInit() {
     this.initialiseFormGroup();
     this.contactState = ContactState.unsent;
+    this.template = 'contact';
+    this.initMenuRows();
   }
 
   public checkStatus(): void {
@@ -63,7 +68,14 @@ export class ContactComponent implements OnInit {
     }
   }
 
-
+  private initMenuRows(): void {
+    this.menuRows = [
+      {
+        navTitle: 'Contact Form',
+        navTemplate: 'contact'
+      }
+      ];
+  }
 
   private initialiseFormGroup(): void {
 
