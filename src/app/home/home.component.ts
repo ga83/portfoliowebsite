@@ -23,13 +23,16 @@ export class HomeComponent implements OnInit {
 
    }
 
+
   ngOnInit() {
+    this.template = 'home';
+    this.initMenuRows();    
   }
 
   private initMenuRows(): void {
     this.menuRows = [
       {
-        navTitle: 'Home',
+        navTitle: 'Home Page',
         navTemplate: 'home'
       }
       ];
