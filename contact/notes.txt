@@ -1,3 +1,5 @@
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
 
 Need to verify email sender on sendgrid. Look into options for own domains.
+
+Make service to restart contact.go if it goes down.

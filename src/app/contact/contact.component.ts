@@ -1,7 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { FormGroup, ReactiveFormsModule, FormControl } from '@angular/forms';
+import { FormGroup, ReactiveFormsModule, FormControl, ValidationErrors } from '@angular/forms';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Validators } from '@angular/forms';
+import { ContactState } from './contact-status';
 
 
 @Component({
@@ -17,6 +18,9 @@ export class ContactComponent implements OnInit {
 
   private signupUrl: string;
   public contactForm: FormGroup;
+
+  public contactState: ContactState;
+
 
   httpOptions = {
     headers: new HttpHeaders({ 'Content-Type': 'application/x-www-form-urlencoded' })
@@ -44,18 +48,38 @@ export class ContactComponent implements OnInit {
 
   ngOnInit() {
     this.initialiseFormGroup();
+    this.contactState = ContactState.unsent;
   }
 
+  public checkStatus(): void {
+    if(
+      this.contactForm.get('name').value == '' &&
+      this.contactForm.get('email').value == '' &&
+      this.contactForm.get('message').value == ''
+      ) {
+
+    } else {
+      this.contactState = ContactState.unsent;
+    }
+  }
+
+
+
   private initialiseFormGroup(): void {
+
     this.contactForm = new FormGroup({
-      name: new FormControl(),
+      name: new FormControl('', []),
       email: new FormControl('',
       [
         Validators.required,
         Validators.pattern("^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,4}$")
       ]),
-      message: new FormControl()
+      message: new FormControl('', [])
     });
+  }
+
+  public ContactState(): any {
+    return ContactState; 
   }
 
   public sendMessage(): void {
@@ -74,10 +98,12 @@ export class ContactComponent implements OnInit {
     this.http.post(this.signupUrl, this.getFormUrlEncoded(contactData), this.httpOptions).subscribe(
       (success) => {
         console.log("success: " + JSON.stringify(success));
+        this.contactState = ContactState.success;
         this.contactForm.reset();
       },
       (error) => {
         console.log("error: " + JSON.stringify(error));
+        this.contactState = ContactState.failure;
       }
     );
   }
