@@ -132,9 +132,9 @@ func sendContactEmail(name string, email string, message string) string {
 
   log.Println("sendgrid key: " + CONFIG_SENDGRID_API_KEY);
 
-	from := mail.NewEmail("Portfolio Bot", "portfolio-contact-bot@guyaaltonen.dev")
+	from := mail.NewEmail("Portfolio Bot", CONFIG_EMAIL_SENDER)
 	subject := "Portfolio - Contact"
-	to := mail.NewEmail("Software 29843", CONFIG_EMAIL_RECEIVER)
+	to := mail.NewEmail("Guy Aaltonen", CONFIG_EMAIL_RECEIVER)
 	plainTextContent := "name: " + name + "\nemail: " + email + "\nmessage: " + message
 	htmlContent := ""
 	emailMessage := mail.NewSingleEmail(from, subject, to, plainTextContent, htmlContent)

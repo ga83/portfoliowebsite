@@ -74,6 +74,7 @@ export class ContactComponent implements OnInit {
     this.http.post(this.signupUrl, this.getFormUrlEncoded(contactData), this.httpOptions).subscribe(
       (success) => {
         console.log("success: " + JSON.stringify(success));
+        this.contactForm.reset();
       },
       (error) => {
         console.log("error: " + JSON.stringify(error));
