@@ -1,4 +1,5 @@
 import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { YoutubePlayerModule } from "ngx-youtube-player";
 
 import { LiveWallpapersComponent } from './live-wallpapers.component';
 

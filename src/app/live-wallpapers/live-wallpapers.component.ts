@@ -3,12 +3,14 @@ import { LinkRow } from '../link-row';
 import { TechnologyRow } from '../technology-row';
 import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 
+
 @Component({
   selector: 'app-live-wallpapers',
   templateUrl: './live-wallpapers.component.html',
   styleUrls: ['./live-wallpapers.component.scss']
 })
 export class LiveWallpapersComponent implements OnInit {
+
 
   kenshoTechnologyRows: TechnologyRow[];
   kenshoLinkRows: LinkRow[];
@@ -74,6 +76,17 @@ export class LiveWallpapersComponent implements OnInit {
   ngOnInit() {
     this.template = 'kensho';
     this.initMenuRows();
+  }
+
+  public player: any;
+  id: string = "r-gGkgW6QSI";
+
+  savePlayer(player) {
+    this.player = player;
+    console.log("player instance", player);
+  }
+  onStateChange(event) {
+    console.log("player state", event.data);
   }
 
   private initMenuRows(): void {

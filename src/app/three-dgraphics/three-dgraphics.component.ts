@@ -20,6 +20,8 @@ export class ThreeDGraphicsComponent implements OnInit {
   menuRows: Array<any>;
   template: string = '';
 
+  public id: string[] = [ "TJZ9GhS4y4A", "j6-Lthdlbdk", "X1VWJ3fX2ik", "gF6lRuaFmZM", "GOK5fGA87_I", "r-gGkgW6QSI" ];
+
   constructor() { 
     this.modelTechnologyRows = [TechnologyRow.blenderRow];
     this.modelLinkRows = [new LinkRow(LinkRow.turbosquidImage, this.modelLink)];

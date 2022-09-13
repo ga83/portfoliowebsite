@@ -14,6 +14,49 @@
         3D animations made in Blender.
       <app-technology-collage [technologyRows]="this.animationTechnologyRows"></app-technology-collage>
       <app-link-collage [linkRows]="this.animationLinkRows"></app-link-collage>
+
+      <youtube-player
+      [videoId]="id[0]"
+      (ready)="savePlayer($event)"
+      (change)="onStateChange($event)"
+      [playerVars]="playerVars">
+    </youtube-player>
+
+    <youtube-player
+    [videoId]="id[1]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  <youtube-player
+  [videoId]="id[2]"
+  (ready)="savePlayer($event)"
+  (change)="onStateChange($event)"
+  [playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+[videoId]="id[3]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+[videoId]="id[4]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+[videoId]="id[5]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
     </div>
 
 

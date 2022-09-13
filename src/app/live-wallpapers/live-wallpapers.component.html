@@ -9,6 +9,13 @@
         <app-technology-collage [technologyRows]="this.kenshoTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.kenshoLinkRows"></app-link-collage>
 
+     <youtube-player
+          [videoId]="id"
+          (ready)="savePlayer($event)"
+          (change)="onStateChange($event)"
+          [playerVars]="playerVars">
+        </youtube-player>
+
   </div>
 
   <div *ngIf="template === 'bokeh'">

@@ -20,6 +20,8 @@ import { LinkCollageComponent } from './link-collage/link-collage.component';
 
 import { HttpClientModule } from '@angular/common/http';
 import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.component';
+import { NgxYoutubePlayerModule } from 'ngx-youtube-player';
+
 
 @NgModule({
   declarations: [
@@ -43,6 +45,8 @@ import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.compo
     SidebarModule.forRoot(),
     ReactiveFormsModule,
     HttpClientModule,
+    NgxYoutubePlayerModule
+    
   ],
   providers: [],
   bootstrap: [AppComponent]
