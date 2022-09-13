@@ -21,6 +21,7 @@ import { LinkCollageComponent } from './link-collage/link-collage.component';
 import { HttpClientModule } from '@angular/common/http';
 import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.component';
 import { NgxYoutubePlayerModule } from 'ngx-youtube-player';
+import { ImageThumbnailComponent } from './image-thumbnail/image-thumbnail.component';
 
 
 @NgModule({
@@ -37,7 +38,8 @@ import { NgxYoutubePlayerModule } from 'ngx-youtube-player';
     ContactComponent,
     TechnologyCollageComponent,
     LinkCollageComponent,
-    ThreeDGraphicsComponent
+    ThreeDGraphicsComponent,
+    ImageThumbnailComponent
   ],
   imports: [
     BrowserModule,
