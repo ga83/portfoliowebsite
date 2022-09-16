@@ -9,12 +9,21 @@
         <app-technology-collage [technologyRows]="this.kenshoTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.kenshoLinkRows"></app-link-collage>
 
-     <youtube-player
-          [videoId]="id"
-          (ready)="savePlayer($event)"
-          (change)="onStateChange($event)"
-          [playerVars]="playerVars">
-        </youtube-player>
+    <youtube-player
+    class="video-player"
+    [videoId]="kenshoid[0]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  <youtube-player
+  class="video-player"
+  [videoId]="kenshoid[1]"
+  (ready)="savePlayer($event)"
+  (change)="onStateChange($event)"
+  [playerVars]="playerVars">
+</youtube-player>
 
   </div>
 
@@ -22,18 +31,78 @@
     Bokeh is a wallpaper featuring simulated bokeh lights.
     <app-technology-collage [technologyRows]="this.bokehTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.bokehLinkRows"></app-link-collage>
-  </div>
 
+    <youtube-player
+    class="video-player"
+    [videoId]="bokehid[0]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  </div>
+ 
   <div *ngIf="template === 'ribbons'">
     Ribbons is a wallpaper inspired by the Windows Ribbons screensaver.
     <app-technology-collage [technologyRows]="this.ribbonsTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.ribbonsLinkRows"></app-link-collage>
+
+    <youtube-player
+    class="video-player"
+    [videoId]="ribbonsid[0]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  <youtube-player
+  class="video-player"
+  [videoId]="ribbonsid[1]"
+  (ready)="savePlayer($event)"
+  (change)="onStateChange($event)"
+  [playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="ribbonsid[2]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+
   </div>
 
   <div *ngIf="template === 'collage'">
     Collage displays pictures from a folder of your choice.
     <app-technology-collage [technologyRows]="this.collageTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.collageLinkRows"></app-link-collage>
+
+    <youtube-player
+    class="video-player"
+    [videoId]="collageid[0]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  <youtube-player
+  class="video-player"
+  [videoId]="collageid[1]"
+  (ready)="savePlayer($event)"
+  (change)="onStateChange($event)"
+  [playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="collageid[2]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
   </div>
 
   <div *ngIf="template === 'tiles'">

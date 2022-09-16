@@ -1,5 +1,7 @@
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
 
+Make videos of apps for portfolio.
+
 Need to verify email sender on sendgrid. Look into options for own domains.
 
 Make reactive, works on all device sizes and aspect ratios.
@@ -12,3 +14,4 @@ Need basic email address validation and disabling of submit button until "valid"
 
 Improved colors, eg gradients for menu, possibly textures, possible randomised hue.
 
+Re-record bokeh.

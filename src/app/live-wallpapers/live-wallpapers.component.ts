@@ -79,9 +79,29 @@ export class LiveWallpapersComponent implements OnInit {
   }
 
   public player: any;
-  id: string = "r-gGkgW6QSI";
 
-  savePlayer(player) {
+  public ribbonsid: string[] = [
+    'VGurAeKZSng', 
+    'gzaMzS7P5b0', 
+  'Sqc70DoygmE'
+];
+
+public bokehid: string[] = [
+  't9hwvy8ki1g'
+];
+
+public kenshoid: string[] = [
+  't9hwvy8ki1g',
+  't9hwvy8ki1g'
+];
+
+public collageid: string[] = [
+  'BqH7UK2RXqc', 
+  '0dl6gYeELTI', 
+'8CbS41xcfEw'
+];
+
+savePlayer(player) {
     this.player = player;
     console.log("player instance", player);
   }
