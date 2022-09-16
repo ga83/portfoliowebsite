@@ -164,6 +164,14 @@ class="video-player"
     NASA Astronomy Picture of the Day (APOD) is a Muzei Live Wallpaper plugin for Android. It retrieves past NASA Pictures of the Day from the NASA API.
     <app-technology-collage [technologyRows]="this.nasaTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.nasaLinkRows"></app-link-collage>
+
+    <div class="thumbnail-container">
+      <app-image-thumbnail [image]="'image-nasa-01.png'" [link]="_blank"></app-image-thumbnail>
+      <app-image-thumbnail [image]="'image-nasa-02.png'" [link]="_blank"></app-image-thumbnail>
+      <app-image-thumbnail [image]="'image-nasa-03.png'" [link]="_blank"></app-image-thumbnail>
+      <app-image-thumbnail [image]="'image-nasa-04.png'" [link]="_blank"></app-image-thumbnail>
+      <app-image-thumbnail [image]="'image-nasa-05.png'" [link]="_blank"></app-image-thumbnail>
+    </div>
   </div>
 
   <div *ngIf="template === 'muzei_cities'">
