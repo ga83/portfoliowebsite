@@ -101,6 +101,16 @@ public collageid: string[] = [
 '8CbS41xcfEw'
 ];
 
+public tilesid: string[] = [
+  'dUcO3uJlcEU', 
+  'p25-IsmiPz0', 
+'to-j0kEbFtE',
+'BR3OtfNzVmI',
+'vasBvciHNxw',
+'-XHVu1F6ny8'
+];
+
+
 savePlayer(player) {
     this.player = player;
     console.log("player instance", player);

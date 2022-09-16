@@ -109,7 +109,56 @@ class="video-player"
     Tiles displays 3D tiles with multiple configurable options. 
     <app-technology-collage [technologyRows]="this.tilesTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.tilesLinkRows"></app-link-collage>
-  </div>
+
+    <youtube-player
+    class="video-player"
+    [videoId]="tilesid[0]"
+    (ready)="savePlayer($event)"
+    (change)="onStateChange($event)"
+    [playerVars]="playerVars">
+  </youtube-player>
+
+  <youtube-player
+  class="video-player"
+  [videoId]="tilesid[1]"
+  (ready)="savePlayer($event)"
+  (change)="onStateChange($event)"
+  [playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="tilesid[2]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="tilesid[3]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="tilesid[4]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+<youtube-player
+class="video-player"
+[videoId]="tilesid[5]"
+(ready)="savePlayer($event)"
+(change)="onStateChange($event)"
+[playerVars]="playerVars">
+</youtube-player>
+
+</div>
 
   <div *ngIf="template === 'muzei_nasa'">
     NASA Astronomy Picture of the Day (APOD) is a Muzei Live Wallpaper plugin for Android. It retrieves past NASA Pictures of the Day from the NASA API.
