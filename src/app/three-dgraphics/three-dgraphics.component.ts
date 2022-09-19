@@ -22,6 +22,11 @@ export class ThreeDGraphicsComponent implements OnInit {
 
   public id: string[] = [ "TJZ9GhS4y4A", "j6-Lthdlbdk", "X1VWJ3fX2ik", "gF6lRuaFmZM", "GOK5fGA87_I", "r-gGkgW6QSI" ];
 
+
+  player: any;
+  playerVars: any;
+
+
   constructor() { 
     this.modelTechnologyRows = [TechnologyRow.blenderRow];
     this.modelLinkRows = [new LinkRow(LinkRow.turbosquidImage, this.modelLink)];
@@ -34,6 +39,14 @@ export class ThreeDGraphicsComponent implements OnInit {
   ngOnInit() {
     this.template = 'models';
     this.initMenuRows();
+  }
+
+  savePlayer(player) {
+    this.player = player;
+    console.log("player instance", player);
+  }
+  onStateChange(event) {
+    console.log("player state", event.data);
   }
 
   private initMenuRows(): void {

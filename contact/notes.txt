@@ -1,3 +1,13 @@
+in this file:
+node_modules/ngx-youtube-player/lib/models.d.ts
+
+- change
+import '@types/youtube';
+- to
+import 'youtube';
+
+
+
 make actual thumnail files of smaller dimensions, so page loads faster.
 
 inject thumbnail size into app-image-thumbnail component. portrait and landscape images need different sizes to look good.

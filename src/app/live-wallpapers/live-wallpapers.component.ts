@@ -80,6 +80,8 @@ export class LiveWallpapersComponent implements OnInit {
 
   public player: any;
 
+  public playerVars: any;
+
   public ribbonsid: string[] = [
     'VGurAeKZSng', 
     'gzaMzS7P5b0', 

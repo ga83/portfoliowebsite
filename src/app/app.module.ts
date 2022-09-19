@@ -47,7 +47,8 @@ import { ImageThumbnailComponent } from './image-thumbnail/image-thumbnail.compo
     SidebarModule.forRoot(),
     ReactiveFormsModule,
     HttpClientModule,
-    NgxYoutubePlayerModule
+    NgxYoutubePlayerModule,
+    
     
   ],
   providers: [],
