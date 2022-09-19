@@ -11,11 +11,15 @@ export class ImageThumbnailComponent implements OnInit {
   image: string;
 
   @Input()
+  height: number;
+
+  @Input()
   link: string;
 
   constructor() { }
 
   ngOnInit() {
+
   }
 
 }

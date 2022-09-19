@@ -1,5 +1,7 @@
 inject thumbnail size into app-image-thumbnail component. portrait and landscape images need different sizes to look good.
 
+after clicking thumbnail, open image either in new window or an image viewing modal (div?).
+
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
 
 Make videos of apps for portfolio.
