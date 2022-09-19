@@ -23,6 +23,10 @@ import { ThreeDGraphicsComponent } from './three-dgraphics/three-dgraphics.compo
 import { NgxYoutubePlayerModule } from 'ngx-youtube-player';
 import { ImageThumbnailComponent } from './image-thumbnail/image-thumbnail.component';
 
+import 'hammerjs';
+import 'mousetrap';
+import { GalleryModule } from '@ks89/angular-modal-gallery';
+
 
 @NgModule({
   declarations: [
@@ -48,7 +52,7 @@ import { ImageThumbnailComponent } from './image-thumbnail/image-thumbnail.compo
     ReactiveFormsModule,
     HttpClientModule,
     NgxYoutubePlayerModule,
-    
+    GalleryModule
     
   ],
   providers: [],
