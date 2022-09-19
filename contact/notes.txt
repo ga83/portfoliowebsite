@@ -1,3 +1,4 @@
+=== DO NOT DELETE. MAY NEED TO REDO THIS WHEN UPGRADING PACKAGES ===
 in this file:
 node_modules/ngx-youtube-player/lib/models.d.ts
 
@@ -6,7 +7,11 @@ import '@types/youtube';
 - to
 import 'youtube';
 
+- if we get an error message about import syntax.
+====================================================================
 
+
+either make
 
 make actual thumnail files of smaller dimensions, so page loads faster.
 

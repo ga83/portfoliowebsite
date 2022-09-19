@@ -2,6 +2,7 @@ import { Component, OnInit, ViewChild } from '@angular/core';
 import { LinkRow } from '../link-row';
 import { TechnologyRow } from '../technology-row';
 import { MenuBarComponent } from '../menu-bar/menu-bar.component';
+import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, ModalGalleryService, PlainGalleryComponent, PlainGalleryStrategy, PlainLibConfig } from '@ks89/angular-modal-gallery';
 
 
 @Component({
@@ -50,7 +51,9 @@ export class LiveWallpapersComponent implements OnInit {
   menuRows: Array<any>;
   template: string = '';
 
-  constructor() { 
+  constructor(
+    private modalGalleryService: ModalGalleryService    )
+     { 
     this.kenshoTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
     this.kenshoLinkRows = [new LinkRow(LinkRow.playImage, this.kenshoPlayLink), new LinkRow(LinkRow.gitlabImage, this.kenshoGitlabLink)];
 
@@ -76,6 +79,7 @@ export class LiveWallpapersComponent implements OnInit {
   ngOnInit() {
     this.template = 'kensho';
     this.initMenuRows();
+    this.initImages();
   }
 
   public player: any;
@@ -112,6 +116,81 @@ public tilesid: string[] = [
 'W0N54FkvpX4'
 ];
 
+images: Array<Image>; // init this array with your images
+
+private initImages(): void {
+  this.images = [
+    new Image(0, {
+      img:
+        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img1.jpg',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(1, {
+      img:
+        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img2.jpg',
+      description: 'Description 2'
+    }),
+    new Image(
+      2,
+      {
+        img:
+          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img3.jpg',
+        description: 'Description 3',
+        extUrl: 'http://www.google.com'
+      },
+      {
+        img:
+          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/thumbs/img3.png',
+        title: 'custom title 2',
+        alt: 'custom alt 2',
+        ariaLabel: 'arial label 2'
+      }
+    ),
+    new Image(3, {
+      img:
+        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img4.jpg',
+      description: 'Description 4',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(
+      4,
+      {
+        img:
+          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img5.jpg'
+      },
+      {
+        img:
+          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/thumbs/img5.jpg'
+      }
+    )
+  ];
+}
+
+
+public  libConfigPlainGalleryGrid: PlainLibConfig = {
+  plainGalleryConfig: {
+    strategy: PlainGalleryStrategy.GRID,
+    layout: new GridLayout({ width: '80px', height: '80px' }, { length: 3, wrap: true })
+  }
+};
+
+
+
+onShow(id: number, index: number, images: Image[] = this.images): void {
+  const dialogRef: ModalGalleryRef = this.modalGalleryService.open({
+    id,
+    images,
+    currentImage: images[index]
+  }) as ModalGalleryRef;
+}
+
+openModal(id: number, imageIndex: number): void {
+  const dialogRef: ModalGalleryRef = this.modalGalleryService.open({
+    id: id,
+    images: this.images,
+    currentImage: this.images[imageIndex],
+  } as ModalGalleryConfig) as ModalGalleryRef;
+}
 
 savePlayer(player) {
     this.player = player;
