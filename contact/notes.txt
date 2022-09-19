@@ -1,3 +1,5 @@
+make actual thumnail files of smaller dimensions, so page loads faster.
+
 inject thumbnail size into app-image-thumbnail component. portrait and landscape images need different sizes to look good.
 
 after clicking thumbnail, open image either in new window or an image viewing modal (div?).
