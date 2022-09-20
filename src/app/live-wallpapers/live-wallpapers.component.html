@@ -187,18 +187,14 @@ class="video-player"
       <app-image-thumbnail [height]= "500" [image]="'image-cities-05.png'" [link]="'_blank'"></app-image-thumbnail>
     </div>
 
-    <!--
-    <button (click)="openModal(100, 0)">Open modal gallery id=1 at index=0</button>
-    -->
 
-    <div class="full-screen modal">
-      <h4>Plain gallery grid layout and custom size</h4>
-      <br>
-      <ks-plain-gallery [id]="203" [images]="images"
-                        [config]="libConfigPlainGalleryGrid"
-                        (clickImage)="onShow(203, $event)"></ks-plain-gallery>
-                      </div>
 
+    <section>
+      <h3>B18 - (id=519) - Simple demo - buttons config DEFAULT strategy (only close)</h3>
+      <button (click)="openModal(519, images, imageIndex, CONFIG519)">Open modalgallery at index={{imageIndex}}</button>
+    </section>
+    
+    
 
 </div>
 </div>

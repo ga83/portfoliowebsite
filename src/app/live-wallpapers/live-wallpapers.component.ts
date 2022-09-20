@@ -1,8 +1,10 @@
-import { Component, OnInit, ViewChild } from '@angular/core';
+import { Component, OnInit, TemplateRef, ViewChild } from '@angular/core';
 import { LinkRow } from '../link-row';
 import { TechnologyRow } from '../technology-row';
 import { MenuBarComponent } from '../menu-bar/menu-bar.component';
-import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, ModalGalleryService, PlainGalleryComponent, PlainGalleryStrategy, PlainLibConfig } from '@ks89/angular-modal-gallery';
+import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, ModalGalleryService, ModalLibConfig, PlainGalleryComponent, PlainGalleryStrategy, PlainLibConfig } from '@ks89/angular-modal-gallery';
+import { DomSanitizer } from '@angular/platform-browser';
+import * as libConfigs from './libconfigs';
 
 
 @Component({
@@ -12,6 +14,7 @@ import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, Mod
 })
 export class LiveWallpapersComponent implements OnInit {
 
+  
 
   kenshoTechnologyRows: TechnologyRow[];
   kenshoLinkRows: LinkRow[];
@@ -52,7 +55,8 @@ export class LiveWallpapersComponent implements OnInit {
   template: string = '';
 
   constructor(
-    private modalGalleryService: ModalGalleryService    )
+    private modalGalleryService: ModalGalleryService, 
+    private sanitizer: DomSanitizer    )
      { 
     this.kenshoTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
     this.kenshoLinkRows = [new LinkRow(LinkRow.playImage, this.kenshoPlayLink), new LinkRow(LinkRow.gitlabImage, this.kenshoGitlabLink)];
@@ -79,12 +83,24 @@ export class LiveWallpapersComponent implements OnInit {
   ngOnInit() {
     this.template = 'kensho';
     this.initMenuRows();
-    this.initImages();
   }
+
+
+  @ViewChild('previewsTemplate')
+  previewsTemplate?: TemplateRef<HTMLElement>;
+
+
+  private count = 0;
+
+  imageIndex = 0;
+  galleryId = 1;
+  isPlaying = true;
 
   public player: any;
 
   public playerVars: any;
+
+
 
   public ribbonsid: string[] = [
     'VGurAeKZSng', 
@@ -116,10 +132,8 @@ public tilesid: string[] = [
 'W0N54FkvpX4'
 ];
 
-images: Array<Image>; // init this array with your images
 
-private initImages(): void {
-  this.images = [
+images: Image[] = [
     new Image(0, {
       img:
         'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img1.jpg',
@@ -164,31 +178,29 @@ private initImages(): void {
       }
     )
   ];
-}
+
+  // array with a single image inside (the first one)
+  singleImage: Image[] = [this.images[0]];
 
 
-public  libConfigPlainGalleryGrid: PlainLibConfig = {
-  plainGalleryConfig: {
-    strategy: PlainGalleryStrategy.GRID,
-    layout: new GridLayout({ width: '80px', height: '80px' }, { length: 3, wrap: true })
+public CONFIG519: ModalLibConfig = libConfigs.LIBCONFIG_519;
+
+
+openModal(id: number, imagesArrayToUse: Image[], imageIndex: number, libConfig?: ModalLibConfig): void {
+  if(imagesArrayToUse.length === 0) {
+    console.error('Cannot open modal-gallery because images array cannot be empty');
+    return;
   }
-};
-
-
-
-onShow(id: number, index: number, images: Image[] = this.images): void {
+  if(imageIndex > imagesArrayToUse.length - 1) {
+    console.error('Cannot open modal-gallery because imageIndex must be valid');
+    return;
+  }
+  const imageToShow: Image = imagesArrayToUse[imageIndex];
   const dialogRef: ModalGalleryRef = this.modalGalleryService.open({
     id,
-    images,
-    currentImage: images[index]
-  }) as ModalGalleryRef;
-}
-
-openModal(id: number, imageIndex: number): void {
-  const dialogRef: ModalGalleryRef = this.modalGalleryService.open({
-    id: id,
-    images: this.images,
-    currentImage: this.images[imageIndex],
+    images: imagesArrayToUse,
+    currentImage: imageToShow,
+    libConfig,
   } as ModalGalleryConfig) as ModalGalleryRef;
 }
 
@@ -196,6 +208,7 @@ savePlayer(player) {
     this.player = player;
     console.log("player instance", player);
   }
+
   onStateChange(event) {
     console.log("player state", event.data);
   }
