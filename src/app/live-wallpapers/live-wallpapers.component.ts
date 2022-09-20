@@ -5,6 +5,7 @@ import { MenuBarComponent } from '../menu-bar/menu-bar.component';
 import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, ModalGalleryService, ModalLibConfig, PlainGalleryComponent, PlainGalleryStrategy, PlainLibConfig } from '@ks89/angular-modal-gallery';
 import { DomSanitizer } from '@angular/platform-browser';
 import * as libConfigs from './libconfigs';
+import { Subscription } from 'rxjs';
 
 
 @Component({
@@ -245,4 +246,40 @@ savePlayer(player) {
       },
     ];
   }
+
+  // subscriptions to receive events from the gallery
+  // REMEMBER TO call unsubscribe(); in ngOnDestroy (see below)
+  private closeSubscription: Subscription | undefined;
+  private showSubscription: Subscription | undefined;
+  private firstImageSubscription: Subscription | undefined;
+  private lastImageSubscription: Subscription | undefined;
+  private hasDataSubscription: Subscription | undefined;
+  private buttonBeforeHookSubscription: Subscription | undefined;
+  private buttonAfterHookSubscription: Subscription | undefined;
+
+  ngOnDestroy(): void {
+    // release resources to prevent memory leaks and unexpected behaviours
+    if (this.closeSubscription) {
+      this.closeSubscription.unsubscribe();
+    }
+    if (this.showSubscription) {
+      this.showSubscription.unsubscribe();
+    }
+    if (this.firstImageSubscription) {
+      this.firstImageSubscription.unsubscribe();
+    }
+    if (this.lastImageSubscription) {
+      this.lastImageSubscription.unsubscribe();
+    }
+    if (this.hasDataSubscription) {
+      this.hasDataSubscription.unsubscribe();
+    }
+    if (this.buttonBeforeHookSubscription) {
+      this.buttonBeforeHookSubscription.unsubscribe();
+    }
+    if (this.buttonAfterHookSubscription) {
+      this.buttonAfterHookSubscription.unsubscribe();
+    }
+  }
+
 }
