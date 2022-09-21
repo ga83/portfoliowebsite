@@ -12,7 +12,12 @@ import { ContactState } from './contact-status';
 })
 export class ContactComponent implements OnInit {
 
-  private CONGIGURE_FOR_SERVER: boolean = false;
+
+  // ****** LOCALHOST VS SERVER ***************
+  private CONGIGURE_FOR_SERVER: boolean = true;
+  // ******************************************
+
+
   private IP: string;
   private PROTOCOL: string;
 

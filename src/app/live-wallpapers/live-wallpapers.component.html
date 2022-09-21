@@ -9,21 +9,6 @@
         <app-technology-collage [technologyRows]="this.kenshoTechnologyRows"></app-technology-collage>
     <app-link-collage [linkRows]="this.kenshoLinkRows"></app-link-collage>
 
-    <youtube-player
-    class="video-player"
-    [videoId]="kenshoid[0]"
-    (ready)="savePlayer($event)"
-    (change)="onStateChange($event)"
-    [playerVars]="playerVars">
-  </youtube-player>
-
-  <youtube-player
-  class="video-player"
-  [videoId]="kenshoid[1]"
-  (ready)="savePlayer($event)"
-  (change)="onStateChange($event)"
-  [playerVars]="playerVars">
-</youtube-player>
 
   </div>
 

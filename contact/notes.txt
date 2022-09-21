@@ -1,3 +1,8 @@
+firewall to use is ufw
+
+$ sudo ufw allow <portnumber>
+
+
 === DO NOT DELETE. MAY NEED TO REDO THIS WHEN UPGRADING PACKAGES. ===
 in this file:
 node_modules/ngx-youtube-player/lib/models.d.ts
@@ -9,6 +14,23 @@ import 'youtube';
 
 - if we get an error message about import syntax.
 ====================================================================
+
+
+trivia page was disabled. re-enable it when it is hosted.
+
+
+sendgrid bug when sending from vps.
+- sendgrid response indicates that it thinks the "message" field doesn't have a length of at least 1 character.
+{"errors":[{"message":"The content value must be a string at least one character in length.","field":"content.1.value","help":"http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.content.value"}]}
+
+
+
+contact page was disabled. re-enable it when sendgrid bug is fixed.
+- when it works (eg from localhost), the response has a field called X-Message-Id. the response does not contain it when it fails. may or may not be important.
+
+
+
+add video to kensho page.
 
 
 either
