@@ -57,7 +57,8 @@ export class LiveWallpapersComponent implements OnInit {
 
   constructor(
     private modalGalleryService: ModalGalleryService, 
-    private sanitizer: DomSanitizer    )
+    private sanitizer: DomSanitizer   
+    )
      { 
     this.kenshoTechnologyRows = [TechnologyRow.javaRow, TechnologyRow.libgdxRow, TechnologyRow.openGlRow];
     this.kenshoLinkRows = [new LinkRow(LinkRow.playImage, this.kenshoPlayLink), new LinkRow(LinkRow.gitlabImage, this.kenshoGitlabLink)];
@@ -92,13 +93,11 @@ export class LiveWallpapersComponent implements OnInit {
 
 
   private count = 0;
-
   imageIndex = 0;
   galleryId = 1;
   isPlaying = true;
 
   public player: any;
-
   public playerVars: any;
 
 

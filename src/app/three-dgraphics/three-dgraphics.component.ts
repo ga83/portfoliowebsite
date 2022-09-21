@@ -1,6 +1,12 @@
 import { Component, OnInit } from '@angular/core';
 import { LinkRow } from '../link-row';
 import { TechnologyRow } from '../technology-row';
+import { Subscription } from 'rxjs';
+import { GridLayout, Image, LineLayout, ModalGalleryConfig, ModalGalleryRef, ModalGalleryService, ModalLibConfig, PlainGalleryComponent, PlainGalleryStrategy, PlainLibConfig } from '@ks89/angular-modal-gallery';
+import * as libConfigs from './libconfigs';
+import { DomSanitizer } from '@angular/platform-browser';
+
+
 
 @Component({
   selector: 'app-three-dgraphics',
@@ -25,15 +31,20 @@ export class ThreeDGraphicsComponent implements OnInit {
 
   player: any;
   playerVars: any;
+  
 
 
-  constructor() { 
+  constructor(
+    private modalGalleryService: ModalGalleryService, 
+    private sanitizer: DomSanitizer 
+  ) { 
     this.modelTechnologyRows = [TechnologyRow.blenderRow];
     this.modelLinkRows = [new LinkRow(LinkRow.turbosquidImage, this.modelLink)];
 
     this.animationTechnologyRows = [TechnologyRow.blenderRow];
     this.animationLinkRows = [new LinkRow(LinkRow.youtubeImage, this.animationLink)];
 
+    
   }
 
   ngOnInit() {
@@ -60,6 +71,114 @@ export class ThreeDGraphicsComponent implements OnInit {
         navTemplate: 'animation'
       },
     ];
+  }
+
+  public imagesModels: Image[] = [
+    new Image(0, {
+      img:
+        './assets/model-guardian2600-render-01.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(1, {
+      img:
+        './assets/model-guardian2600-render-02.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(2, {
+      img:
+        './assets/model-guardian2600-render-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(3, {
+      img:
+        './assets/model-jetpack-render-01.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(4, {
+      img:
+        './assets/model-jetpack-render-02.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(5, {
+      img:
+        './assets/model-jetpack-render-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(6, {
+      img:
+        './assets/model-plasma-pistol-render-01.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(7, {
+      img:
+        './assets/model-plasma-pistol-render-02.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(8, {
+      img:
+        './assets/model-plasma-pistol-render-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(9, {
+      img:
+        './assets/model-rocket-campus-01.png',
+      extUrl: 'http://www.google.com'
+    }),
+  ];
+
+  public CONFIG519: ModalLibConfig = libConfigs.LIBCONFIG_519;
+
+  openModal(id: number, imagesArrayToUse: Image[], imageIndex: number, libConfig?: ModalLibConfig): void {
+    if(imagesArrayToUse.length === 0) {
+      console.error('Cannot open modal-gallery because images array cannot be empty');
+      return;
+    }
+    if(imageIndex > imagesArrayToUse.length - 1) {
+      console.error('Cannot open modal-gallery because imageIndex must be valid');
+      return;
+    }
+    const imageToShow: Image = imagesArrayToUse[imageIndex];
+    const dialogRef: ModalGalleryRef = this.modalGalleryService.open({
+      id,
+      images: imagesArrayToUse,
+      currentImage: imageToShow,
+      libConfig,
+    } as ModalGalleryConfig) as ModalGalleryRef;
+  }
+  
+    // subscriptions to receive events from the gallery
+  // REMEMBER TO call unsubscribe(); in ngOnDestroy (see below)
+  private closeSubscription: Subscription | undefined;
+  private showSubscription: Subscription | undefined;
+  private firstImageSubscription: Subscription | undefined;
+  private lastImageSubscription: Subscription | undefined;
+  private hasDataSubscription: Subscription | undefined;
+  private buttonBeforeHookSubscription: Subscription | undefined;
+  private buttonAfterHookSubscription: Subscription | undefined;
+
+  ngOnDestroy(): void {
+    // release resources to prevent memory leaks and unexpected behaviours
+    if (this.closeSubscription) {
+      this.closeSubscription.unsubscribe();
+    }
+    if (this.showSubscription) {
+      this.showSubscription.unsubscribe();
+    }
+    if (this.firstImageSubscription) {
+      this.firstImageSubscription.unsubscribe();
+    }
+    if (this.lastImageSubscription) {
+      this.lastImageSubscription.unsubscribe();
+    }
+    if (this.hasDataSubscription) {
+      this.hasDataSubscription.unsubscribe();
+    }
+    if (this.buttonBeforeHookSubscription) {
+      this.buttonBeforeHookSubscription.unsubscribe();
+    }
+    if (this.buttonAfterHookSubscription) {
+      this.buttonAfterHookSubscription.unsubscribe();
+    }
   }
 
 }
