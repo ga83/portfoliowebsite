@@ -180,20 +180,20 @@ class="video-player"
     <app-link-collage [linkRows]="this.citiesLinkRows"></app-link-collage>
 
     <div class="thumbnail-container">
-      <app-image-thumbnail [height]= "500" [image]="'image-cities-01.png'" [link]="'_blank'"></app-image-thumbnail>
-      <app-image-thumbnail [height]= "500" [image]="'image-cities-02.png'" [link]="'_blank'"></app-image-thumbnail>
-      <app-image-thumbnail [height]= "500" [image]="'image-cities-03.png'" [link]="'_blank'"></app-image-thumbnail>
-      <app-image-thumbnail [height]= "500" [image]="'image-cities-04.png'" [link]="'_blank'"></app-image-thumbnail>
-      <app-image-thumbnail [height]= "500" [image]="'image-cities-05.png'" [link]="'_blank'"></app-image-thumbnail>
+      <app-image-thumbnail (click)="openModal(519, images, 0, CONFIG519)" [height]= "500" [image]="'image-cities-01.png'" [link]="'_blank'"></app-image-thumbnail>
+      <app-image-thumbnail (click)="openModal(519, images, 1, CONFIG519)" [height]= "500" [image]="'image-cities-02.png'" [link]="'_blank'"></app-image-thumbnail>
+      <app-image-thumbnail (click)="openModal(519, images, 2, CONFIG519)" [height]= "500" [image]="'image-cities-03.png'" [link]="'_blank'"></app-image-thumbnail>
+      <app-image-thumbnail (click)="openModal(519, images, 3, CONFIG519)" [height]= "500" [image]="'image-cities-04.png'" [link]="'_blank'"></app-image-thumbnail>
+      <app-image-thumbnail (click)="openModal(519, images, 4, CONFIG519)" [height]= "500" [image]="'image-cities-05.png'" [link]="'_blank'"></app-image-thumbnail>
     </div>
 
 
-
+<!--
     <section>
       <h3>B18 - (id=519) - Simple demo - buttons config DEFAULT strategy (only close)</h3>
       <button (click)="openModal(519, images, imageIndex, CONFIG519)">Open modalgallery at index={{imageIndex}}</button>
     </section>
-    
+  -->
     
 
 </div>

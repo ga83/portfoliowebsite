@@ -134,50 +134,33 @@ public tilesid: string[] = [
 ];
 
 
+
 images: Image[] = [
     new Image(0, {
       img:
-        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img1.jpg',
+        './assets/image-cities-01.png',
       extUrl: 'http://www.google.com'
     }),
     new Image(1, {
       img:
-        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img2.jpg',
-      description: 'Description 2'
-    }),
-    new Image(
-      2,
-      {
-        img:
-          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img3.jpg',
-        description: 'Description 3',
-        extUrl: 'http://www.google.com'
-      },
-      {
-        img:
-          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/thumbs/img3.png',
-        title: 'custom title 2',
-        alt: 'custom alt 2',
-        ariaLabel: 'arial label 2'
-      }
-    ),
-    new Image(3, {
-      img:
-        'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img4.jpg',
-      description: 'Description 4',
+        './assets/image-cities-02.png',
       extUrl: 'http://www.google.com'
     }),
-    new Image(
-      4,
-      {
-        img:
-          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/img5.jpg'
-      },
-      {
-        img:
-          'https://stackblitz.com/files/angular-modal-gallery-v8/github/Ks89/stackblitz-angular-modal-gallery-v8/master/src/assets/images/gallery/thumbs/img5.jpg'
-      }
-    )
+    new Image(2, {
+      img:
+        './assets/image-cities-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(3, {
+      img:
+        './assets/image-cities-04.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(4, {
+      img:
+        './assets/image-cities-05.png',
+      extUrl: 'http://www.google.com'
+    }),
   ];
 
   // array with a single image inside (the first one)
