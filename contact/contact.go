@@ -69,6 +69,11 @@ func main() {
 		})
 
 
+// test ****
+  result := sendContactEmail("testprog", "testprog@testprog.com", "this is a test from testprog")
+   log.Print(result)
+// *********
+
       // status message
     log.Print("Listening on port " + fmt.Sprint(CONFIG_PORT))
 
@@ -83,6 +88,8 @@ func main() {
             log.Print(err)
         }
     }
+
+
 
 }
 

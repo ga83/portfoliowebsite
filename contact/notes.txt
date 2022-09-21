@@ -27,7 +27,8 @@ sendgrid bug when sending from vps.
 
 contact page was disabled. re-enable it when sendgrid bug is fixed.
 - when it works (eg from localhost), the response has a field called X-Message-Id. the response does not contain it when it fails. may or may not be important.
-
+- debug it by editing the contact.go program to send a message as soon as it starts, without waiting for http requests.
+- done. it still has the same error, thinking the message is less than 1 character, when sending from vps.
 
 
 add video to kensho page.
