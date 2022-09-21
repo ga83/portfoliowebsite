@@ -134,8 +134,35 @@ public tilesid: string[] = [
 ];
 
 
+public imagesNasa: Image[] = [
+  new Image(0, {
+    img:
+      './assets/image-nasa-01.png',
+    extUrl: 'http://www.google.com'
+  }),
+  new Image(1, {
+    img:
+      './assets/image-nasa-02.png',
+    extUrl: 'http://www.google.com'
+  }),
+  new Image(2, {
+    img:
+      './assets/image-nasa-03.png',
+    extUrl: 'http://www.google.com'
+  }),
+  new Image(3, {
+    img:
+      './assets/image-nasa-04.png',
+    extUrl: 'http://www.google.com'
+  }),
+  new Image(4, {
+    img:
+      './assets/image-nasa-05.png',
+    extUrl: 'http://www.google.com'
+  }),
+];
 
-images: Image[] = [
+public imagesWallpaper: Image[] = [
     new Image(0, {
       img:
         './assets/image-cities-01.png',
@@ -164,7 +191,7 @@ images: Image[] = [
   ];
 
   // array with a single image inside (the first one)
-  singleImage: Image[] = [this.images[0]];
+  singleImage: Image[] = [this.imagesWallpaper[0]];
 
 
 public CONFIG519: ModalLibConfig = libConfigs.LIBCONFIG_519;
