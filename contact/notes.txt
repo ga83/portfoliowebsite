@@ -1,4 +1,4 @@
-=== DO NOT DELETE. MAY NEED TO REDO THIS WHEN UPGRADING PACKAGES ===
+=== DO NOT DELETE. MAY NEED TO REDO THIS WHEN UPGRADING PACKAGES. ===
 in this file:
 node_modules/ngx-youtube-player/lib/models.d.ts
 
@@ -11,28 +11,36 @@ import 'youtube';
 ====================================================================
 
 
-either make
+either
+- make actual thumnail files of smaller dimensions, so page loads faster.
+- inject thumbnail size into app-image-thumbnail component. portrait and landscape images need different sizes to look good.
 
-make actual thumnail files of smaller dimensions, so page loads faster.
 
-inject thumbnail size into app-image-thumbnail component. portrait and landscape images need different sizes to look good.
+opened image in gallery isn't very big, especially portrait ones. allow to open image in a new window. (right click open in new window works, but maybe add a button or just catch click on the image again).
+
 
 after clicking thumbnail, open image either in new window or an image viewing modal (div?).
 
+
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
+
 
 Make videos of apps for portfolio.
 
+
 Need to verify email sender on sendgrid. Look into options for own domains.
+
 
 Make reactive, works on all device sizes and aspect ratios.
 
+
 Make service to restart contact.go if it goes down.
+
 
 Contact form says "success" even if the form isn't filled properly, eg without all fields full.
 
+
 Need basic email address validation and disabling of submit button until "valid".
 
-Improved colors, eg gradients for menu, possibly textures, possible randomised hue.
 
-Re-record bokeh.
+Improved colors, eg gradients for menu, possibly textures, possible randomised hue.
