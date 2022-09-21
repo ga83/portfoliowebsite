@@ -77,10 +77,10 @@
       class="vertical-menu-item"
       (click)="open3dGraphics();"
       [ngClass]="{
-        'vertical-menu-item-selected': '3dmodels' == selectedString,
-        'vertical-menu-item-hovered-but-not-selected': '3dmodels' != selectedString && '3dmodels' == hoveredString
+        'vertical-menu-item-selected': 'threedgraphics' == selectedString,
+        'vertical-menu-item-hovered-but-not-selected': '3dmodels' != selectedString && 'threedgraphics' == hoveredString
   }"
-    (mouseenter)="setHovered('3dmodels');"
+    (mouseenter)="setHovered('threedgraphics');"
     (mouseleave)="setHovered(null);;"
     >
         3D Graphics
