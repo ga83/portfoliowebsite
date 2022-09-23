@@ -143,7 +143,7 @@ func sendContactEmail(name string, email string, message string) string {
 	subject := "Portfolio - Contact"
 	to := mail.NewEmail("Guy Aaltonen", CONFIG_EMAIL_RECEIVER)
 	plainTextContent := "name: " + name + "\nemail: " + email + "\nmessage: " + message
-	htmlContent := ""
+	htmlContent := "name: " + name + "<br/>  email: " + email + "<br/>message: " + message
 	emailMessage := mail.NewSingleEmail(from, subject, to, plainTextContent, htmlContent)
 	client := sendgrid.NewSendClient(CONFIG_SENDGRID_API_KEY)
 	response, err := client.Send(emailMessage)
