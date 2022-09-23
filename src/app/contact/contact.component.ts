@@ -13,9 +13,6 @@ import { ContactState } from './contact-status';
 export class ContactComponent implements OnInit {
 
 
-  // ****** LOCALHOST VS SERVER ***************
-  private CONGIGURE_FOR_SERVER: boolean = true;
-  // ******************************************
 
 
   private IP: string;
@@ -38,6 +35,11 @@ export class ContactComponent implements OnInit {
 
   menuRows: Array<any>;
   template: string = '';
+
+
+  // ****** LOCALHOST VS SERVER ***************
+  private CONGIGURE_FOR_SERVER: boolean = false;
+  // ******************************************
 
 
   constructor(
