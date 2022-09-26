@@ -1,12 +1,16 @@
+======================
 the file contact.service needs to be copied to /etc/systemd/system/contact.service
 then:
 $ systemctl daemon-reload
 $ systemctl enable contact
 $ systemctl start contact
+======================
 
 
+======================
 firewall to use is ufw
 $ sudo ufw allow <portnumber>
+======================
 
 
 === DO NOT DELETE. MAY NEED TO REDO THIS WHEN UPGRADING PACKAGES. ===
@@ -22,21 +26,10 @@ import 'youtube';
 ====================================================================
 
 
-make menu bar items wrap.
-- on both orientations, because some people may be using low res screens.
-
-
 ask about people using linux screensavers.
 
 
 trivia page was disabled. re-enable it when the trivia game is hosted.
-
-
-get contact program running as a service.
-
-
-add video to kensho page.
-- videos are on youtube already. just edit the website.
 
 
 either
@@ -53,19 +46,10 @@ after clicking thumbnail, open image either in new window or an image viewing mo
 contact.conf is located in ~/conf , an absolute path location, to completely avoid the possibility of adding config to the git repository.
 
 
-Make videos of apps for portfolio.
-
-
 Need to verify email sender on sendgrid. Look into options for own domains.
 
 
-Make reactive, works on all device sizes and aspect ratios.
-
-
-Make service to restart contact.go if it goes down.
-
-
-Contact form says "success" even if the form isn't filled properly, eg without all fields full.
+Fix contact form says "success" even if the form isn't filled properly, eg without all fields full.
 
 
 Need basic email address validation and disabling of submit button until "valid".
