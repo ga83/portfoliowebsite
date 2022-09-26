@@ -16,6 +16,10 @@ import 'youtube';
 ====================================================================
 
 
+make menu bar items wrap.
+- on both orientations, because some people may be using low res screens.
+
+
 ask about people using linux screensavers.
 
 
