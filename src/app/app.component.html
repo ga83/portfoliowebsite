@@ -2,40 +2,40 @@
 
   <div class="menu-bar-container">
 
-      <div class="vertical-menu-item" (click)="openHome();" [ngClass]="{
-        'vertical-menu-item-selected': 'home' == selectedString,
-        'vertical-menu-item-hovered-but-not-selected': 'home' != selectedString && 'home' == hoveredString
+      <div class="main-menu-item" (click)="openHome();" [ngClass]="{
+        'main-menu-item-selected': 'home' == selectedString,
+        'main-menu-item-hovered-but-not-selected': 'home' != selectedString && 'home' == hoveredString
       }" (mouseenter)="setHovered('home');" (mouseleave)="setHovered(null);;">
         <div>
           Home
         </div>
       </div>
 
-      <div class="vertical-menu-item" (click)="openGames();" [ngClass]="{
-          'vertical-menu-item-selected': 'games' == selectedString,
-          'vertical-menu-item-hovered-but-not-selected': 'games' != selectedString && 'games' == hoveredString
+      <div class="main-menu-item" (click)="openGames();" [ngClass]="{
+          'main-menu-item-selected': 'games' == selectedString,
+          'main-menu-item-hovered-but-not-selected': 'games' != selectedString && 'games' == hoveredString
              }" (mouseenter)="setHovered('games');" (mouseleave)="setHovered(null);;">
         Games
       </div>
 
-      <div class="vertical-menu-item" (click)="openLiveWallpapers();" [ngClass]="{
-      'vertical-menu-item-selected': 'livewallpapers' == selectedString,
-      'vertical-menu-item-hovered-but-not-selected': 'livewallpapers' != selectedString && 'livewallpapers' == hoveredString
+      <div class="main-menu-item" (click)="openLiveWallpapers();" [ngClass]="{
+      'main-menu-item-selected': 'livewallpapers' == selectedString,
+      'main-menu-item-hovered-but-not-selected': 'livewallpapers' != selectedString && 'livewallpapers' == hoveredString
 }" (mouseenter)="setHovered('livewallpapers');" (mouseleave)="setHovered(null);;">
         Live Wallpapers
       </div>
 
-      <div class="vertical-menu-item" (click)="open3dGraphics();" [ngClass]="{
-        'vertical-menu-item-selected': 'threedgraphics' == selectedString,
-        'vertical-menu-item-hovered-but-not-selected': '3dmodels' != selectedString && 'threedgraphics' == hoveredString
+      <div class="main-menu-item" (click)="open3dGraphics();" [ngClass]="{
+        'main-menu-item-selected': 'threedgraphics' == selectedString,
+        'main-menu-item-hovered-but-not-selected': '3dmodels' != selectedString && 'threedgraphics' == hoveredString
   }" (mouseenter)="setHovered('threedgraphics');" (mouseleave)="setHovered(null);;">
         3D Graphics
       </div>
 
 
-      <div class="vertical-menu-item" (click)="openContact();" [ngClass]="{
-    'vertical-menu-item-selected': 'contact' == selectedString,
-    'vertical-menu-item-hovered-but-not-selected': 'contact' != selectedString && 'contact' == hoveredString
+      <div class="main-menu-item" (click)="openContact();" [ngClass]="{
+    'main-menu-item-selected': 'contact' == selectedString,
+    'main-menu-item-hovered-but-not-selected': 'contact' != selectedString && 'contact' == hoveredString
      }" (mouseenter)="setHovered('contact');" (mouseleave)="setHovered(null);;">
         Contact
       </div>
@@ -43,8 +43,11 @@
 
   </div>
 
-<!--  <div style="margin-left: 210px;"> -->
-    <div>
+<div class="menu-content-divider">
+
+</div>
+
+    <div class="router-outlet">
       <!-- router outlet displays the main page content -->
     <router-outlet></router-outlet>
   </div>
