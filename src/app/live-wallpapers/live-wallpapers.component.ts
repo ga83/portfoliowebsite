@@ -113,8 +113,8 @@ public bokehid: string[] = [
 ];
 
 public kenshoid: string[] = [
-  't9hwvy8ki1g',
-  't9hwvy8ki1g'
+  'jACci4jGH2M',
+  'wbSX8YVtlW8'
 ];
 
 public collageid: string[] = [

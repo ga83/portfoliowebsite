@@ -16,8 +16,13 @@ import 'youtube';
 ====================================================================
 
 
+ask about people using linux screensavers.
+
+
 trivia page was disabled. re-enable it when the trivia game is hosted.
 
+
+get contact program running as a service.
 
 
 add video to kensho page.
