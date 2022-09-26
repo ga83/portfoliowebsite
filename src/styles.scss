@@ -27,12 +27,14 @@ $headingfontsizemobile: 14px;
       background: $verticalbackgroundcolor;
       display: flex;
       flex-direction: row;
+      height: 22%;
     }    
     .menu-content-divider {
-
+      height: 1%;
+      width: 100%;      
     }
     .router-outlet {
-
+      height: 77%;      
     }
 }
 
