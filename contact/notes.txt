@@ -1,5 +1,11 @@
-firewall to use is ufw
+the file contact.service needs to be copied to /etc/systemd/system/contact.service
+then:
+$ systemctl daemon-reload
+$ systemctl enable contact
+$ systemctl start contact
 
+
+firewall to use is ufw
 $ sudo ufw allow <portnumber>
 
 

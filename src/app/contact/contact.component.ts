@@ -38,7 +38,7 @@ export class ContactComponent implements OnInit {
 
 
   // ****** LOCALHOST VS SERVER ***************
-  private CONGIGURE_FOR_SERVER: boolean = false;
+  private CONGIGURE_FOR_SERVER: boolean = true;
   // ******************************************
 
 
