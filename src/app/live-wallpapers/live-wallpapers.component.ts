@@ -246,11 +246,11 @@ savePlayer(player) {
         navTemplate: 'tiles'
       },
       {
-        navTitle: 'NASA APOD',
+        navTitle: 'NASA',
         navTemplate: 'muzei_nasa'
       },
       {
-        navTitle: 'World Cities',
+        navTitle: 'Cities',
         navTemplate: 'muzei_cities'
       },
     ];
