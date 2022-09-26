@@ -26,6 +26,10 @@ import 'youtube';
 ====================================================================
 
 
+
+make tech and links thumbnails smaller on mobile. currently almost overflows.
+
+
 ask about people using linux screensavers.
 
 
