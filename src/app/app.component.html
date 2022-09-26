@@ -1,9 +1,6 @@
-<div class="app-component">
+<div class="app-component" class="menu-and-content-container">
 
-  <div class="menu-bar">
-
-<!--    <div style="display: inline-block;"> -->
-      <div style="display: inline-block;">
+  <div class="menu-bar-container">
 
       <div class="vertical-menu-item" (click)="openHome();" [ngClass]="{
         'vertical-menu-item-selected': 'home' == selectedString,
@@ -44,11 +41,11 @@
       </div>
 
 
-    </div>
   </div>
 
-  <div style="margin-left: 210px;">
-    <!-- router outlet displays the main page content -->
+<!--  <div style="margin-left: 210px;"> -->
+    <div>
+      <!-- router outlet displays the main page content -->
     <router-outlet></router-outlet>
   </div>
 

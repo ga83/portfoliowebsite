@@ -1,13 +1,5 @@
 $headingcolor: #ffffff;
 $contentbackgroundcolor: #ffffff;
-//$selectedbackgroundcolor: #005544;
-//$selectedbackgroundcolor: #0099ff;
-
-/*
-$horizontalhoverbackgroundcolor: rgb(0,255 * 0.6, 192 * 0.6);
-$verticalbackgroundcolor: rgb(0,255 * 0.1, 192 * 0.1);
-$verticalhoverbackgroundcolor: rgb(0,255 * 0.2, 192 * 0.2);
-*/
 
 $selectedbackgroundcolor:        rgb(0.0, 128 * 0.6, 255 * 0.6);
 $horizontalhoverbackgroundcolor: rgb(0.0, 128 * 0.8, 255 * 0.8);
@@ -19,6 +11,33 @@ $verticalhoverbackgroundcolor:   rgb(0.0, 128 * 0.4, 255 * 0.4);
 $contentcolor: $selectedbackgroundcolor;
 $headingfontsize: 24px;
 $h1fontsize: 32px;
+
+
+@media only screen and (max-width: 800px) {
+  .menu-and-content-container {
+    background-color: $selectedbackgroundcolor;
+    display: flex;
+    flex-direction: column;
+  }
+  .menu-bar-container {
+      background: $verticalbackgroundcolor;
+      display: flex;
+      flex-direction: row;
+    }    
+}
+
+@media only screen and (min-width: 801px) {
+  .menu-and-content-container {
+    background-color: $selectedbackgroundcolor;
+    display: block;
+    flex-direction: row;
+  }
+  .menu-bar-container {
+      background: $verticalbackgroundcolor;
+      display: flex;
+      flex-direction: column;
+    }
+}
 
 .app-component {
   background: $selectedbackgroundcolor;
@@ -58,12 +77,6 @@ h1 {
   padding-top: 10px;
 }
 
-.menu-bar {
-//  width: 200px;
-//  min-width: 200px;
-  background: $verticalbackgroundcolor;
-  float: left;
-}
 
 .vertical-menu-item {
   cursor: pointer;
