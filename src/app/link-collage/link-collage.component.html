@@ -1,5 +1,5 @@
 <div class="link-row">
-    <div class="thumbnail">
+    <div class="thumbnail" *ngIf="linkRows.length > 0">
         <img class="thumbnail" src="/assets/logo-links.png">        
     </div>
     <div *ngFor="let linkRow of linkRows" class="thumbnail">

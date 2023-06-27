@@ -38,6 +38,7 @@ $h1fontsizemobile: 20px;
     }
     .horizontal-menu-item {
       font-size: 12px;
+      margin-right: 5px;
       }
       .main-menu-item {
         cursor: pointer;
@@ -88,6 +89,7 @@ $h1fontsizemobile: 20px;
     }
     .horizontal-menu-item {
       font-size: 16px;
+      margin-right: 5px;
       }
       .main-menu-item {
         cursor: pointer;
@@ -172,6 +174,9 @@ h1, h2, h3, h4, h5 {
   background: $selectedbackgroundcolor;
   border-radius: 6px 6px 0px 0px;
   white-space: nowrap;
+
+  margin-right: 5px;
+
 }
 
 
