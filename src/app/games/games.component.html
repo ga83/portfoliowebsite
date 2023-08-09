@@ -10,6 +10,7 @@
         <app-link-collage [linkRows]="this.triviaLinkRows"></app-link-collage>
       </div>
 
+      <!--
       <div *ngIf="template === 'highwayrace'" class="content">
       Golden Eagle Racing is a 2.5D racing game, inspired by 16 bit console racing games.
       <app-technology-collage [technologyRows]="this.highwayTechnologyRows"></app-technology-collage>
@@ -24,11 +25,21 @@
     </youtube-player>
   
     </div>
+  -->
 
     <div *ngIf="template === 'kirra'" class="content">
       Kirra is a match-based puzzle game.
       <app-technology-collage [technologyRows]="this.kirraTechnologyRows"></app-technology-collage>
       <app-link-collage [linkRows]="this.kirraLinkRows"></app-link-collage>
+
+      <youtube-player
+      class="video-player"
+      [videoId]="kirraid[0]"
+      (ready)="savePlayer($event)"
+      (change)="onStateChange($event)"
+      [playerVars]="playerVars">
+    </youtube-player>
+
     </div>
 
 

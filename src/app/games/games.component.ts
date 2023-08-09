@@ -33,6 +33,10 @@ export class GamesComponent implements OnInit {
     'agtvkHUo4rA', 
 ];
 
+public kirraid: string[] = [
+  'OXAgqJ07AxI', 
+];
+
 
   constructor() { 
     this.triviaTechnologyRows = [TechnologyRow.typescriptRow, TechnologyRow.angularRow, TechnologyRow.golangRow, TechnologyRow.mysqlRow];
@@ -70,12 +74,12 @@ export class GamesComponent implements OnInit {
         navTitle: 'Dolphin Trivia',
         navTemplate: 'dolphintrivia'
       },
-      
+      /*
       {
         navTitle: 'Golden Eagle Racing',
         navTemplate: 'highwayrace'
       },
-
+    */
       {
         navTitle: 'Kirra',
         navTemplate: 'kirra'
