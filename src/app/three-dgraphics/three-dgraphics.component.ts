@@ -17,7 +17,7 @@ export class ThreeDGraphicsComponent implements OnInit {
 
   modelTechnologyRows: TechnologyRow[];
   modelLinkRows: LinkRow[];
-  modelLink: string = 'https://www.turbosquid.com/Search/Artists/guardian2600';
+  modelLink: string = 'https://www.cgtrader.com/guardian2600';
 
   animationTechnologyRows: TechnologyRow[];
   animationLinkRows: LinkRow[];
@@ -39,7 +39,7 @@ export class ThreeDGraphicsComponent implements OnInit {
     private sanitizer: DomSanitizer 
   ) { 
     this.modelTechnologyRows = [TechnologyRow.blenderRow];
-    this.modelLinkRows = [new LinkRow(LinkRow.turbosquidImage, this.modelLink)];
+    this.modelLinkRows = [new LinkRow(LinkRow.cgtraderImage, this.modelLink)];
 
     this.animationTechnologyRows = [TechnologyRow.blenderRow];
     this.animationLinkRows = [new LinkRow(LinkRow.youtubeImage, this.animationLink)];
@@ -124,6 +124,28 @@ export class ThreeDGraphicsComponent implements OnInit {
         './assets/model-rocket-campus-01.png',
       extUrl: 'http://www.google.com'
     }),
+    new Image(10, {
+      img:
+        './assets/model-bowl-many-stripes-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(11, {
+      img:
+        './assets/model-bowl-many-stripes-05.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(12, {
+      img:
+        './assets/model-freezer-02.png',
+      extUrl: 'http://www.google.com'
+    }),
+    new Image(13, {
+      img:
+        './assets/model-freezer-03.png',
+      extUrl: 'http://www.google.com'
+    }),
+
+
   ];
 
   public CONFIG519: ModalLibConfig = libConfigs.LIBCONFIG_519;

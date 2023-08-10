@@ -34,7 +34,7 @@ export class GamesComponent implements OnInit {
 ];
 
 public kirraid: string[] = [
-  'OXAgqJ07AxI', 
+  'w-wI6YErZEs', 
 ];
 
 
